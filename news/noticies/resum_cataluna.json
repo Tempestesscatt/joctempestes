@@ -1,0 +1,7983 @@
+{
+  "generat": "2026-11-29T09:03:58+01:00",
+  "idioma": "ca",
+  "font_dades": "GFS (NOAA/NCEP)",
+  "cicle_gfs": "2026-11-29T00:00Z",
+  "model_ia": "gemini-3.1-flash-lite",
+  "periode": {
+    "inici": "2026-11-29",
+    "fi": "2026-12-14"
+  },
+  "resum": {
+    "titol": "Fred i calma meteorològica a la vista",
+    "resum_general": "Hola, meteoaficionats! Des de tempestes.cat us portem el resum de l'evolució del temps per als propers 16 dies basat en el model GFS. Esperem un inici de desembre marcat per un descens de les temperatures, tot i que la fiabilitat de la previsió disminueix considerablement a partir del dia 7-8.",
+    "setmana_1": {
+      "resum": "La primera setmana estarà marcada per una entrada d'aire més fred que farà baixar les temperatures de manera generalitzada, especialment a partir del 5 de desembre. Des de tempestes.cat observem que les precipitacions seran escasses, amb algun episodi puntual de pluja i neu en cotes mitjanes.",
+      "temperatures": "Trobarem un descens tèrmic progressiu, amb valors de Tmin que podran baixar dels 0 graus a molts punts de l'interior i Pirineu.",
+      "precipitacio": "Precipitacions molt discretes en general, amb algun xàfec local el dia 5 de desembre.",
+      "vent": "Bufarà amb ratxes moderades, especialment al litoral i prelitoral durant els dies 5 i 6 de desembre."
+    },
+    "setmana_2": {
+      "resum": "La segona setmana es presenta força estable i tranquil·la, amb temperatures que es mantindran en valors hivernals, sense grans canvis ni episodis de precipitació destacables.",
+      "incertesa": "Des de tempestes.cat us recordem que, en ser una previsió a llarg termini, la fiabilitat és baixa i els models poden variar significativament."
+    },
+    "zones": [
+      {
+        "zona": "Litoral i prelitoral",
+        "resum": "Setmana amb temperatures suaus al principi, però amb una refrescada notable a partir del dia 5. El vent serà el protagonista puntual amb ratxes que podrien ser destacables a zones com el Maresme.",
+        "destacats": [
+          {
+            "comarca": "Maresme",
+            "municipi": "Mataró",
+            "motiu": "Ratxes de vent de fins a 55 km/h el dia 6 de desembre"
+          }
+        ]
+      },
+      {
+        "zona": "Interior",
+        "resum": "Ambient clarament hivernal amb gelades freqüents a partir del dia 5. Les precipitacions seran molt limitades, tot i que hi ha potencial per a algun episodi de neu en cotes baixes.",
+        "destacats": [
+          {
+            "comarca": "Osona",
+            "municipi": "Vic",
+            "motiu": "Acumulació de neu de 2.5 cm el dia 5 de desembre"
+          },
+          {
+            "comarca": "Solsonès",
+            "municipi": "Solsona",
+            "motiu": "Acumulació de neu de 4.7 cm el dia 5 de desembre"
+          }
+        ]
+      },
+      {
+        "zona": "Pirineu i Prepirineu",
+        "resum": "Fred intens i ambient d'hivern. Les nevades seran puntuals i poc abundants, concentrant-se principalment a principis de desembre.",
+        "destacats": [
+          {
+            "comarca": "Berguedà",
+            "municipi": "Berga",
+            "motiu": "Acumulació de neu de 4.6 cm el dia 5 de desembre"
+          }
+        ]
+      },
+      {
+        "zona": "Camp de Tarragona i Terres de l'Ebre",
+        "resum": "Setmana amb temperatures que es mantindran força estables, amb un episodi de pluja el dia 5 que podria ser el més destacat de la setmana.",
+        "destacats": [
+          {
+            "comarca": "Tarragonès",
+            "municipi": "Tarragona",
+            "motiu": "Precipitació de 6 mm el dia 5 de desembre"
+          }
+        ]
+      }
+    ],
+    "episodis": [
+      {
+        "model": "GFS",
+        "tipus": "pluja",
+        "data_inici": "2026-12-05",
+        "data_fi": "2026-12-05",
+        "comarca": "Berguedà",
+        "municipi": "Berga",
+        "valor": "9 mm",
+        "descripcio": "Dia amb precipitacions destacables en aquesta zona de l'interior.",
+        "gravetat": "baixa"
+      },
+      {
+        "model": "GFS",
+        "tipus": "neu",
+        "data_inici": "2026-12-05",
+        "data_fi": "2026-12-05",
+        "comarca": "Solsonès",
+        "municipi": "Solsona",
+        "valor": "4.7 cm",
+        "descripcio": "Nevada puntual que deixarà un mantell blanc a cotes mitjanes.",
+        "gravetat": "baixa"
+      },
+      {
+        "model": "GFS",
+        "tipus": "vent",
+        "data_inici": "2026-12-06",
+        "data_fi": "2026-12-06",
+        "comarca": "Maresme",
+        "municipi": "Mataró",
+        "valor": "55 km/h",
+        "descripcio": "El vent bufarà amb força al litoral català.",
+        "gravetat": "mitjana"
+      }
+    ],
+    "avis_incertesa": "Des de tempestes.cat us recordem que, a partir del dia 7-8, la fiabilitat del model GFS baixa molt, així que seguiu les actualitzacions diàries!"
+  },
+  "punts": [
+    {
+      "comarca": "Barcelonès",
+      "municipi": "Barcelona",
+      "zona": "Litoral i prelitoral",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 14.6,
+          "tmin": 12.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 16.1,
+          "tmin": 12.3,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 17.0,
+          "cape_jkg": 11.0,
+          "cin_jkg": -3.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 13.2,
+          "tmin": 11.3,
+          "pluja_mm": 0.4,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 19.0,
+          "cin_jkg": -4.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 14.8,
+          "tmin": 10.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -3.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 16.9,
+          "tmin": 10.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 13.0,
+          "tmin": 10.1,
+          "pluja_mm": 0.4,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 23.0,
+          "cape_jkg": 17.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 9.4,
+          "tmin": 6.5,
+          "pluja_mm": 1.5,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 32.0,
+          "cape_jkg": 10.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 13.1,
+          "tmin": 6.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 41.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 10.4,
+          "tmin": 7.3,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 11.0,
+          "cin_jkg": -7.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 12.3,
+          "tmin": 5.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 18.0,
+          "cape_jkg": 5.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 10.1,
+          "tmin": 8.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 18.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 10.0,
+          "tmin": 6.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 10.8,
+          "tmin": 5.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 11.7,
+          "tmin": 5.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 10.0,
+          "tmin": 5.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 11.5,
+          "tmin": 5.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Baix Llobregat",
+      "municipi": "Sant Feliu de Llobregat",
+      "zona": "Litoral i prelitoral",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 14.9,
+          "tmin": 11.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -7.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 15.3,
+          "tmin": 12.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -11.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 13.2,
+          "tmin": 9.6,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 15.0,
+          "cin_jkg": -6.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 13.9,
+          "tmin": 8.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 16.1,
+          "tmin": 9.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 13.5,
+          "tmin": 8.7,
+          "pluja_mm": 0.5,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 29.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 8.9,
+          "tmin": 5.2,
+          "pluja_mm": 2.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 7.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 12.8,
+          "tmin": 3.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 9.3,
+          "tmin": 5.1,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 18.0,
+          "cape_jkg": 24.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 11.4,
+          "tmin": 4.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 9.4,
+          "tmin": 6.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 9.4,
+          "tmin": 4.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 9.7,
+          "tmin": 3.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 10.3,
+          "tmin": 3.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 9.6,
+          "tmin": 3.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 10.9,
+          "tmin": 3.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Vallès Occidental",
+      "municipi": "Sabadell",
+      "zona": "Litoral i prelitoral",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 14.9,
+          "tmin": 11.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -7.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 15.3,
+          "tmin": 12.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -11.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 13.2,
+          "tmin": 9.6,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 15.0,
+          "cin_jkg": -6.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 13.9,
+          "tmin": 8.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 16.1,
+          "tmin": 9.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 13.5,
+          "tmin": 8.7,
+          "pluja_mm": 0.5,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 29.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 8.9,
+          "tmin": 5.2,
+          "pluja_mm": 2.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 7.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 12.8,
+          "tmin": 3.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 9.3,
+          "tmin": 5.1,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 18.0,
+          "cape_jkg": 24.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 11.4,
+          "tmin": 4.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 9.4,
+          "tmin": 6.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 9.4,
+          "tmin": 4.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 9.7,
+          "tmin": 3.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 10.3,
+          "tmin": 3.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 9.6,
+          "tmin": 3.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 10.9,
+          "tmin": 3.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Vallès Oriental",
+      "municipi": "Granollers",
+      "zona": "Litoral i prelitoral",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 14.6,
+          "tmin": 12.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 16.1,
+          "tmin": 12.3,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 17.0,
+          "cape_jkg": 11.0,
+          "cin_jkg": -3.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 13.2,
+          "tmin": 11.3,
+          "pluja_mm": 0.4,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 19.0,
+          "cin_jkg": -4.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 14.8,
+          "tmin": 10.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -3.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 16.9,
+          "tmin": 10.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 13.0,
+          "tmin": 10.1,
+          "pluja_mm": 0.4,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 23.0,
+          "cape_jkg": 17.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 9.4,
+          "tmin": 6.5,
+          "pluja_mm": 1.5,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 32.0,
+          "cape_jkg": 10.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 13.1,
+          "tmin": 6.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 41.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 10.4,
+          "tmin": 7.3,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 11.0,
+          "cin_jkg": -7.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 12.3,
+          "tmin": 5.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 18.0,
+          "cape_jkg": 5.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 10.1,
+          "tmin": 8.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 18.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 10.0,
+          "tmin": 6.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 10.8,
+          "tmin": 5.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 11.7,
+          "tmin": 5.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 10.0,
+          "tmin": 5.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 11.5,
+          "tmin": 5.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Maresme",
+      "municipi": "Mataró",
+      "zona": "Litoral i prelitoral",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 13.5,
+          "tmin": 12.3,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -3.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 15.3,
+          "tmin": 12.6,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 15.0,
+          "cape_jkg": 12.0,
+          "cin_jkg": -6.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 13.4,
+          "tmin": 12.5,
+          "pluja_mm": 0.6,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 19.0,
+          "cin_jkg": -10.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 14.4,
+          "tmin": 11.6,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 17.0,
+          "cape_jkg": 5.0,
+          "cin_jkg": -9.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 15.9,
+          "tmin": 12.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 13.4,
+          "tmin": 11.0,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 31.0,
+          "cape_jkg": 5.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 9.9,
+          "tmin": 8.0,
+          "pluja_mm": 1.5,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 48.0,
+          "cape_jkg": 8.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 12.1,
+          "tmin": 7.9,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 55.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 11.2,
+          "tmin": 8.7,
+          "pluja_mm": 0.4,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 26.0,
+          "cape_jkg": 44.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 12.6,
+          "tmin": 7.9,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 24.0,
+          "cape_jkg": 7.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 10.1,
+          "tmin": 8.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 36.0,
+          "cape_jkg": 4.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 9.7,
+          "tmin": 7.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 22.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 10.5,
+          "tmin": 6.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 11.8,
+          "tmin": 7.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 15.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 10.0,
+          "tmin": 7.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 12.0,
+          "tmin": 8.0,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 25.0,
+          "cape_jkg": 29.0,
+          "cin_jkg": -5.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Garraf",
+      "municipi": "Vilanova i la Geltrú",
+      "zona": "Litoral i prelitoral",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 14.6,
+          "tmin": 13.2,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 4.0,
+          "cin_jkg": -10.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 15.5,
+          "tmin": 12.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 9.0,
+          "cin_jkg": -30.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 14.1,
+          "tmin": 10.8,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 27.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 13.9,
+          "tmin": 10.5,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 9.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 16.0,
+          "tmin": 11.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 14.4,
+          "tmin": 10.6,
+          "pluja_mm": 1.3,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 33.0,
+          "cape_jkg": 33.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 10.5,
+          "tmin": 6.5,
+          "pluja_mm": 0.8,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 39.0,
+          "cape_jkg": 23.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 13.4,
+          "tmin": 5.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 29.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 10.6,
+          "tmin": 7.0,
+          "pluja_mm": 0.3,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 24.0,
+          "cape_jkg": 35.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 11.8,
+          "tmin": 6.7,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 21.0,
+          "cape_jkg": 10.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 8.7,
+          "tmin": 7.9,
+          "pluja_mm": 0.4,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 17.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 10.2,
+          "tmin": 6.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 10.2,
+          "tmin": 5.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 11.1,
+          "tmin": 5.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 10.3,
+          "tmin": 5.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 11.5,
+          "tmin": 5.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Alt Penedès",
+      "municipi": "Vilafranca del Penedès",
+      "zona": "Litoral i prelitoral",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 14.6,
+          "tmin": 13.2,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 4.0,
+          "cin_jkg": -10.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 15.5,
+          "tmin": 12.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 9.0,
+          "cin_jkg": -30.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 14.1,
+          "tmin": 10.8,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 27.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 13.9,
+          "tmin": 10.5,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 9.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 16.0,
+          "tmin": 11.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 14.4,
+          "tmin": 10.6,
+          "pluja_mm": 1.3,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 33.0,
+          "cape_jkg": 33.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 10.5,
+          "tmin": 6.5,
+          "pluja_mm": 0.8,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 39.0,
+          "cape_jkg": 23.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 13.4,
+          "tmin": 5.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 29.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 10.6,
+          "tmin": 7.0,
+          "pluja_mm": 0.3,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 24.0,
+          "cape_jkg": 35.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 11.8,
+          "tmin": 6.7,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 21.0,
+          "cape_jkg": 10.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 8.7,
+          "tmin": 7.9,
+          "pluja_mm": 0.4,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 17.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 10.2,
+          "tmin": 6.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 10.2,
+          "tmin": 5.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 11.1,
+          "tmin": 5.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 10.3,
+          "tmin": 5.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 11.5,
+          "tmin": 5.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Baix Penedès",
+      "municipi": "El Vendrell",
+      "zona": "Litoral i prelitoral",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 14.6,
+          "tmin": 11.5,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 7.0,
+          "cin_jkg": -3.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 14.9,
+          "tmin": 10.4,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 4.0,
+          "cin_jkg": -26.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 13.7,
+          "tmin": 8.9,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 8.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 12.9,
+          "tmin": 9.9,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -11.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 15.9,
+          "tmin": 9.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 14.3,
+          "tmin": 8.9,
+          "pluja_mm": 2.3,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 29.0,
+          "cape_jkg": 11.0,
+          "cin_jkg": -3.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 9.4,
+          "tmin": 4.1,
+          "pluja_mm": 1.3,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 31.0,
+          "cape_jkg": 6.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 12.1,
+          "tmin": 3.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 28.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 10.4,
+          "tmin": 5.7,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 21.0,
+          "cape_jkg": 18.0,
+          "cin_jkg": -3.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 11.1,
+          "tmin": 5.3,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 18.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 7.9,
+          "tmin": 6.1,
+          "pluja_mm": 0.6,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 4.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 9.0,
+          "tmin": 4.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 9.6,
+          "tmin": 3.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 10.8,
+          "tmin": 3.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 10.0,
+          "tmin": 4.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 10.8,
+          "tmin": 4.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Selva",
+      "municipi": "Lloret de Mar",
+      "zona": "Litoral i prelitoral",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 14.4,
+          "tmin": 6.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 15.3,
+          "tmin": 8.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -17.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 13.4,
+          "tmin": 9.7,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 15.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 14.2,
+          "tmin": 7.8,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 11.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 16.8,
+          "tmin": 8.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 13.4,
+          "tmin": 7.4,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 23.0,
+          "cape_jkg": 4.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 9.1,
+          "tmin": 5.5,
+          "pluja_mm": 0.4,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 42.0,
+          "cape_jkg": 8.0,
+          "cin_jkg": -4.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 11.0,
+          "tmin": 3.9,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 56.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 9.7,
+          "tmin": 4.4,
+          "pluja_mm": 1.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 37.0,
+          "cin_jkg": -3.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 11.5,
+          "tmin": 2.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 9.0,
+          "tmin": 3.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 24.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 9.3,
+          "tmin": 2.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 9.6,
+          "tmin": 1.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 10.5,
+          "tmin": 2.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 10.3,
+          "tmin": 2.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 9.6,
+          "tmin": 3.8,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 27.0,
+          "cin_jkg": -16.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Gironès",
+      "municipi": "Girona",
+      "zona": "Litoral i prelitoral",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 13.9,
+          "tmin": 5.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 15.0,
+          "tmin": 8.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 7.0,
+          "cin_jkg": -3.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 13.2,
+          "tmin": 8.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 6.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 14.8,
+          "tmin": 6.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -12.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 17.3,
+          "tmin": 8.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 13.1,
+          "tmin": 6.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 26.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 8.5,
+          "tmin": 4.7,
+          "pluja_mm": 0.5,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 36.0,
+          "cape_jkg": 7.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 10.7,
+          "tmin": 3.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 33.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 7.3,
+          "tmin": 3.5,
+          "pluja_mm": 1.3,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 10.0,
+          "cin_jkg": -5.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 10.3,
+          "tmin": 2.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 8.5,
+          "tmin": 2.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 8.4,
+          "tmin": 1.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 9.1,
+          "tmin": 0.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 10.4,
+          "tmin": 1.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 9.3,
+          "tmin": 2.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 9.7,
+          "tmin": 3.7,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 32.0,
+          "cin_jkg": -6.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Baix Empordà",
+      "municipi": "La Bisbal d'Empordà",
+      "zona": "Litoral i prelitoral",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 14.7,
+          "tmin": 5.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 14.8,
+          "tmin": 9.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 13.5,
+          "tmin": 10.1,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 16.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 15.1,
+          "tmin": 7.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 6.0,
+          "cin_jkg": -20.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 17.5,
+          "tmin": 9.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 13.0,
+          "tmin": 6.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 30.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 8.9,
+          "tmin": 4.2,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 42.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 10.6,
+          "tmin": 4.5,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 52.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 9.2,
+          "tmin": 4.4,
+          "pluja_mm": 0.8,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 39.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 10.2,
+          "tmin": 2.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 9.1,
+          "tmin": 1.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 26.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 8.5,
+          "tmin": 1.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 8.7,
+          "tmin": -0.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 23.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 10.7,
+          "tmin": 1.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 8.9,
+          "tmin": 1.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 10.2,
+          "tmin": 3.1,
+          "pluja_mm": 0.3,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 21.0,
+          "cape_jkg": 42.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Alt Empordà",
+      "municipi": "Figueres",
+      "zona": "Litoral i prelitoral",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 13.7,
+          "tmin": 6.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 14.5,
+          "tmin": 8.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 13.0,
+          "tmin": 8.5,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 17.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 14.8,
+          "tmin": 7.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -31.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 18.4,
+          "tmin": 9.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 15.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 13.5,
+          "tmin": 6.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 25.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 9.5,
+          "tmin": 4.2,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 46.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 11.6,
+          "tmin": 4.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 52.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 9.7,
+          "tmin": 3.7,
+          "pluja_mm": 0.6,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 23.0,
+          "cape_jkg": 22.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 10.1,
+          "tmin": 1.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 9.8,
+          "tmin": 1.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 18.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 9.5,
+          "tmin": 1.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 9.3,
+          "tmin": -0.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 21.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 9.9,
+          "tmin": 1.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 9.4,
+          "tmin": 1.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 11.2,
+          "tmin": 4.5,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 37.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Pla de l'Estany",
+      "municipi": "Banyoles",
+      "zona": "Litoral i prelitoral",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 13.9,
+          "tmin": 5.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 15.0,
+          "tmin": 8.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 7.0,
+          "cin_jkg": -3.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 13.2,
+          "tmin": 8.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 6.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 14.8,
+          "tmin": 6.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -12.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 17.3,
+          "tmin": 8.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 13.1,
+          "tmin": 6.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 26.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 8.5,
+          "tmin": 4.7,
+          "pluja_mm": 0.5,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 36.0,
+          "cape_jkg": 7.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 10.7,
+          "tmin": 3.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 33.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 7.3,
+          "tmin": 3.5,
+          "pluja_mm": 1.3,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 10.0,
+          "cin_jkg": -5.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 10.3,
+          "tmin": 2.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 8.5,
+          "tmin": 2.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 8.4,
+          "tmin": 1.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 9.1,
+          "tmin": 0.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 10.4,
+          "tmin": 1.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 9.3,
+          "tmin": 2.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 9.7,
+          "tmin": 3.7,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 32.0,
+          "cin_jkg": -6.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Bages",
+      "municipi": "Manresa",
+      "zona": "Interior",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 13.1,
+          "tmin": 5.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 12.6,
+          "tmin": 6.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 11.6,
+          "tmin": 4.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 12.3,
+          "tmin": 4.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 13.3,
+          "tmin": 5.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 12.2,
+          "tmin": 4.3,
+          "pluja_mm": 0.6,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 24.0,
+          "cin_jkg": -6.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 7.4,
+          "tmin": 0.9,
+          "pluja_mm": 5.9,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 11.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 7.7,
+          "tmin": -0.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 7.8,
+          "tmin": 0.0,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 16.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 8.4,
+          "tmin": 0.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 21.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 6.5,
+          "tmin": 0.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 6.1,
+          "tmin": 0.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 7.4,
+          "tmin": -0.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 7.4,
+          "tmin": -0.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 7.8,
+          "tmin": -0.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 8.1,
+          "tmin": -0.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Osona",
+      "municipi": "Vic",
+      "zona": "Interior",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 10.9,
+          "tmin": 3.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 11.6,
+          "tmin": 5.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 9.9,
+          "tmin": 3.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 10.4,
+          "tmin": 2.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 13.6,
+          "tmin": 4.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 4.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 10.8,
+          "tmin": 3.5,
+          "pluja_mm": 0.4,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 3.8,
+          "tmin": -1.5,
+          "pluja_mm": 5.7,
+          "neu_cm": 2.5,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 11.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 8.9,
+          "tmin": -3.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 23.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 3.3,
+          "tmin": -1.5,
+          "pluja_mm": 0.5,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 7.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 5.5,
+          "tmin": -2.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 4.8,
+          "tmin": -0.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 5.5,
+          "tmin": -1.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 6.7,
+          "tmin": -1.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 7.2,
+          "tmin": -1.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 7.6,
+          "tmin": -1.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 7.2,
+          "tmin": -0.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 10.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Moianès",
+      "municipi": "Moià",
+      "zona": "Interior",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 12.8,
+          "tmin": 7.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 12.9,
+          "tmin": 7.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 11.4,
+          "tmin": 6.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 12.0,
+          "tmin": 5.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 13.7,
+          "tmin": 6.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 11.9,
+          "tmin": 5.6,
+          "pluja_mm": 0.7,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 28.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 6.7,
+          "tmin": 2.6,
+          "pluja_mm": 6.3,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 8.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 10.3,
+          "tmin": 0.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 25.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 6.4,
+          "tmin": 1.8,
+          "pluja_mm": 0.3,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 17.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 7.8,
+          "tmin": 1.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 6.9,
+          "tmin": 1.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 4.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 6.7,
+          "tmin": 1.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 7.6,
+          "tmin": 0.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 7.5,
+          "tmin": 0.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 8.1,
+          "tmin": 0.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 8.8,
+          "tmin": 1.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 5.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Lluçanès",
+      "municipi": "Prats de Lluçanès",
+      "zona": "Interior",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 11.0,
+          "tmin": 3.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 11.6,
+          "tmin": 5.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 10.2,
+          "tmin": 3.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 10.4,
+          "tmin": 3.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 12.9,
+          "tmin": 4.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 10.7,
+          "tmin": 3.3,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 5.3,
+          "tmin": -1.4,
+          "pluja_mm": 7.4,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 7.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 9.6,
+          "tmin": -2.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 4.1,
+          "tmin": -0.9,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 6.2,
+          "tmin": -1.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 5.4,
+          "tmin": -0.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 5.4,
+          "tmin": -1.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 6.9,
+          "tmin": -1.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 6.5,
+          "tmin": -1.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 7.5,
+          "tmin": -0.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 7.8,
+          "tmin": -0.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 7.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Anoia",
+      "municipi": "Igualada",
+      "zona": "Interior",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 12.7,
+          "tmin": 6.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 11.3,
+          "tmin": 6.5,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -19.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 11.0,
+          "tmin": 5.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 11.8,
+          "tmin": 5.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 10.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 12.2,
+          "tmin": 6.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 11.5,
+          "tmin": 5.0,
+          "pluja_mm": 1.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 23.0,
+          "cape_jkg": 18.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 6.1,
+          "tmin": 0.6,
+          "pluja_mm": 4.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 25.0,
+          "cape_jkg": 10.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 6.7,
+          "tmin": -0.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 33.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 7.0,
+          "tmin": 1.5,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 13.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 7.8,
+          "tmin": 1.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 4.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 5.5,
+          "tmin": 1.6,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 6.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 4.8,
+          "tmin": 0.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 20.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 6.6,
+          "tmin": -0.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 6.6,
+          "tmin": -0.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 8.0,
+          "tmin": 0.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 7.6,
+          "tmin": 0.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Solsonès",
+      "municipi": "Solsona",
+      "zona": "Interior",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 11.2,
+          "tmin": 3.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 11.0,
+          "tmin": 5.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 9.8,
+          "tmin": 3.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 4.0,
+          "cape_jkg": 4.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 10.7,
+          "tmin": 3.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 12.2,
+          "tmin": 4.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 10.8,
+          "tmin": 3.6,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 6.5,
+          "tmin": -2.6,
+          "pluja_mm": 8.2,
+          "neu_cm": 4.7,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 19.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 6.0,
+          "tmin": -2.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 6.4,
+          "tmin": -1.7,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 28.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 6.0,
+          "tmin": -2.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 15.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 4.8,
+          "tmin": -1.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 5.0,
+          "cin_jkg": -16.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 5.0,
+          "tmin": -1.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 5.7,
+          "tmin": -1.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 5.9,
+          "tmin": -1.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 6.8,
+          "tmin": -0.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 7.1,
+          "tmin": -0.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 7.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Segarra",
+      "municipi": "Cervera",
+      "zona": "Interior",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 11.8,
+          "tmin": 5.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 10.4,
+          "tmin": 6.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 15.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 10.7,
+          "tmin": 4.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 11.2,
+          "tmin": 4.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 10.7,
+          "tmin": 5.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 10.3,
+          "tmin": 4.0,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -23.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 7.7,
+          "tmin": 1.0,
+          "pluja_mm": 5.5,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 24.0,
+          "cape_jkg": 9.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 5.0,
+          "tmin": -0.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 8.0,
+          "tmin": 0.7,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 21.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 7.2,
+          "tmin": 0.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 6.5,
+          "tmin": 1.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 4.8,
+          "tmin": 0.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 4.8,
+          "tmin": -1.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 4.4,
+          "tmin": -1.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 6.1,
+          "tmin": -1.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 8.1,
+          "tmin": -0.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Urgell",
+      "municipi": "Tàrrega",
+      "zona": "Interior",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 11.8,
+          "tmin": 5.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 10.4,
+          "tmin": 6.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 15.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 10.7,
+          "tmin": 4.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 11.2,
+          "tmin": 4.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 10.7,
+          "tmin": 5.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 10.3,
+          "tmin": 4.0,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -23.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 7.7,
+          "tmin": 1.0,
+          "pluja_mm": 5.5,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 24.0,
+          "cape_jkg": 9.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 5.0,
+          "tmin": -0.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 8.0,
+          "tmin": 0.7,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 21.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 7.2,
+          "tmin": 0.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 6.5,
+          "tmin": 1.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 4.8,
+          "tmin": 0.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 4.8,
+          "tmin": -1.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 4.4,
+          "tmin": -1.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 6.1,
+          "tmin": -1.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 8.1,
+          "tmin": -0.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Segrià",
+      "municipi": "Lleida",
+      "zona": "Interior",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 13.6,
+          "tmin": 6.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 12.9,
+          "tmin": 7.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 12.4,
+          "tmin": 6.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 12.6,
+          "tmin": 5.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 13.9,
+          "tmin": 6.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 12.4,
+          "tmin": 6.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 6.4,
+          "tmin": 2.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 7.9,
+          "tmin": 0.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 9.9,
+          "tmin": 0.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 9.9,
+          "tmin": 3.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 7.9,
+          "tmin": 2.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 8.3,
+          "tmin": 1.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 6.9,
+          "tmin": -0.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 7.6,
+          "tmin": -0.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 7.7,
+          "tmin": -0.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 7.4,
+          "tmin": -0.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Noguera",
+      "municipi": "Balaguer",
+      "zona": "Interior",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 12.7,
+          "tmin": 6.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 12.7,
+          "tmin": 7.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 12.0,
+          "tmin": 6.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 12.2,
+          "tmin": 6.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 12.8,
+          "tmin": 6.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 11.5,
+          "tmin": 5.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 6.8,
+          "tmin": 3.0,
+          "pluja_mm": 2.4,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 7.2,
+          "tmin": -0.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 9.8,
+          "tmin": 1.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 17.0,
+          "cape_jkg": 14.0,
+          "cin_jkg": -3.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 9.2,
+          "tmin": 2.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 8.5,
+          "tmin": 2.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 7.3,
+          "tmin": 1.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 6.0,
+          "tmin": -0.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 4.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 6.7,
+          "tmin": -0.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 6.7,
+          "tmin": -0.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 7.2,
+          "tmin": 0.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Garrigues",
+      "municipi": "Les Borges Blanques",
+      "zona": "Interior",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 12.2,
+          "tmin": 6.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 11.9,
+          "tmin": 6.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 11.7,
+          "tmin": 5.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 11.9,
+          "tmin": 6.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 12.5,
+          "tmin": 6.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 11.6,
+          "tmin": 5.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 6.2,
+          "tmin": 2.2,
+          "pluja_mm": 1.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 23.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 6.9,
+          "tmin": 0.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 9.7,
+          "tmin": 0.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 6.0,
+          "cin_jkg": -3.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 8.8,
+          "tmin": 2.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 7.0,
+          "tmin": 2.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 6.9,
+          "tmin": 1.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 15.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 6.2,
+          "tmin": -0.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 6.4,
+          "tmin": -0.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 7.0,
+          "tmin": -0.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 4.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 6.7,
+          "tmin": -0.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Pla d'Urgell",
+      "municipi": "Mollerussa",
+      "zona": "Interior",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 12.1,
+          "tmin": 5.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 11.9,
+          "tmin": 7.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 11.7,
+          "tmin": 5.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 11.8,
+          "tmin": 5.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 12.1,
+          "tmin": 6.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 11.1,
+          "tmin": 5.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 7.8,
+          "tmin": 2.7,
+          "pluja_mm": 4.7,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 10.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 6.4,
+          "tmin": 0.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 9.4,
+          "tmin": 1.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 19.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 8.2,
+          "tmin": 1.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 15.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 7.8,
+          "tmin": 2.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 6.6,
+          "tmin": 1.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 5.5,
+          "tmin": -0.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 6.0,
+          "tmin": -0.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 6.1,
+          "tmin": -0.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 7.6,
+          "tmin": -0.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Garrotxa",
+      "municipi": "Olot",
+      "zona": "Pirineu i Prepirineu",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 12.0,
+          "tmin": 3.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 11.9,
+          "tmin": 5.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 8.0,
+          "cin_jkg": -3.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 10.3,
+          "tmin": 5.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 11.5,
+          "tmin": 3.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 15.1,
+          "tmin": 6.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 11.2,
+          "tmin": 4.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 5.1,
+          "tmin": 1.1,
+          "pluja_mm": 1.4,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 13.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 9.7,
+          "tmin": 0.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 3.4,
+          "tmin": 0.3,
+          "pluja_mm": 0.9,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 19.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 7.3,
+          "tmin": -0.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 5.2,
+          "tmin": -0.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 6.8,
+          "tmin": -0.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 6.9,
+          "tmin": -0.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 9.2,
+          "tmin": 0.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 7.3,
+          "tmin": -0.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 7.9,
+          "tmin": 0.9,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 9.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Ripollès",
+      "municipi": "Ripoll",
+      "zona": "Pirineu i Prepirineu",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 10.2,
+          "tmin": 3.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 9.0,
+          "tmin": 3.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 4.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 7.7,
+          "tmin": 1.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 8.7,
+          "tmin": 1.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 12.5,
+          "tmin": 4.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 8.9,
+          "tmin": 2.9,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 2.4,
+          "tmin": -2.3,
+          "pluja_mm": 2.4,
+          "neu_cm": 2.1,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 9.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 8.0,
+          "tmin": -2.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 1.5,
+          "tmin": -2.7,
+          "pluja_mm": 0.8,
+          "neu_cm": 0.5,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 36.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 4.3,
+          "tmin": -2.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 2.9,
+          "tmin": -2.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 4.7,
+          "tmin": -2.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 4.5,
+          "tmin": -2.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 6.7,
+          "tmin": -0.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 5.4,
+          "tmin": -1.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 4.2,
+          "tmin": -1.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 4.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Berguedà",
+      "municipi": "Berga",
+      "zona": "Pirineu i Prepirineu",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 10.9,
+          "tmin": 2.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 11.7,
+          "tmin": 4.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 9.8,
+          "tmin": 3.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 10.8,
+          "tmin": 3.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 12.6,
+          "tmin": 3.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 10.1,
+          "tmin": 3.1,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 6.2,
+          "tmin": -2.0,
+          "pluja_mm": 9.0,
+          "neu_cm": 4.6,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 8.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 7.7,
+          "tmin": -1.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 5.9,
+          "tmin": -1.1,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 17.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 6.1,
+          "tmin": -2.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 4.8,
+          "tmin": -0.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 5.2,
+          "tmin": -1.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 5.9,
+          "tmin": -1.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 6.6,
+          "tmin": -1.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 6.5,
+          "tmin": -0.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 6.9,
+          "tmin": -0.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 9.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Cerdanya",
+      "municipi": "Puigcerdà",
+      "zona": "Pirineu i Prepirineu",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 8.4,
+          "tmin": 1.9,
+          "pluja_mm": 0.4,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 5.9,
+          "tmin": -2.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 5.9,
+          "tmin": -1.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 4.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 8.1,
+          "tmin": -1.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 7.0,
+          "tmin": -1.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 7.8,
+          "tmin": -3.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": -2.2,
+          "tmin": -6.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 4.0,
+          "tmin": -5.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 0.7,
+          "tmin": -5.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 3.1,
+          "tmin": -5.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": -0.1,
+          "tmin": -6.6,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 2.2,
+          "tmin": -6.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 2.7,
+          "tmin": -5.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 4.4,
+          "tmin": -3.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 4.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 4.5,
+          "tmin": -3.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 1.0,
+          "tmin": -5.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 4.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Alt Urgell",
+      "municipi": "La Seu d'Urgell",
+      "zona": "Pirineu i Prepirineu",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 9.7,
+          "tmin": 2.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 8.3,
+          "tmin": 1.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 6.8,
+          "tmin": -0.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 8.1,
+          "tmin": -0.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 12.2,
+          "tmin": 2.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 9.0,
+          "tmin": -0.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 3.1,
+          "tmin": -4.7,
+          "pluja_mm": 1.6,
+          "neu_cm": 1.6,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 8.3,
+          "tmin": -3.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 2.9,
+          "tmin": -3.8,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 4.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 4.4,
+          "tmin": -4.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 2.1,
+          "tmin": -3.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -4.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 5.2,
+          "tmin": -4.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 5.1,
+          "tmin": -3.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 6.4,
+          "tmin": -3.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 5.9,
+          "tmin": -3.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 3.5,
+          "tmin": -3.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Pallars Jussà",
+      "municipi": "Tremp",
+      "zona": "Pirineu i Prepirineu",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 10.1,
+          "tmin": 3.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 9.6,
+          "tmin": 3.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 8.2,
+          "tmin": 2.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 8.9,
+          "tmin": 1.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 13.2,
+          "tmin": 4.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 9.8,
+          "tmin": 1.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 5.2,
+          "tmin": -1.7,
+          "pluja_mm": 0.7,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 8.3,
+          "tmin": -1.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 5.0,
+          "tmin": -1.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 5.1,
+          "tmin": -2.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 3.2,
+          "tmin": -1.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 5.3,
+          "tmin": -2.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 5.1,
+          "tmin": -2.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 6.5,
+          "tmin": -1.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 6.5,
+          "tmin": -1.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 5.2,
+          "tmin": -2.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Pallars Sobirà",
+      "municipi": "Sort",
+      "zona": "Pirineu i Prepirineu",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 9.1,
+          "tmin": 0.9,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 7.1,
+          "tmin": -1.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 6.4,
+          "tmin": -1.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 8.4,
+          "tmin": -1.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 8.8,
+          "tmin": -0.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 18.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 9.7,
+          "tmin": -2.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 17.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 0.0,
+          "tmin": -5.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 20.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 6.8,
+          "tmin": -4.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 21.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 2.1,
+          "tmin": -4.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 4.9,
+          "tmin": -5.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 0.9,
+          "tmin": -5.2,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 3.7,
+          "tmin": -6.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 20.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 4.3,
+          "tmin": -5.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 5.8,
+          "tmin": -3.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 6.3,
+          "tmin": -3.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 2.5,
+          "tmin": -4.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Alta Ribagorça",
+      "municipi": "El Pont de Suert",
+      "zona": "Pirineu i Prepirineu",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 7.8,
+          "tmin": 1.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 20.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 5.2,
+          "tmin": -1.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 15.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 5.5,
+          "tmin": -0.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 7.2,
+          "tmin": -0.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 17.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 8.2,
+          "tmin": 0.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 23.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 8.8,
+          "tmin": -1.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 22.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": -0.3,
+          "tmin": -5.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 24.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 6.1,
+          "tmin": -4.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 28.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 1.2,
+          "tmin": -4.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 3.4,
+          "tmin": -5.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": -0.8,
+          "tmin": -5.2,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 2.7,
+          "tmin": -5.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 26.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 3.1,
+          "tmin": -4.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 22.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 4.0,
+          "tmin": -3.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 4.9,
+          "tmin": -2.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 1.3,
+          "tmin": -4.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Val d'Aran",
+      "municipi": "Vielha",
+      "zona": "Pirineu i Prepirineu",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 5.6,
+          "tmin": 0.4,
+          "pluja_mm": 0.5,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 9.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 6.1,
+          "tmin": -2.1,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 11.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 6.8,
+          "tmin": -1.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 7.0,
+          "tmin": 0.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 6.5,
+          "tmin": -0.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 6.2,
+          "tmin": -2.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": -2.5,
+          "tmin": -7.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 4.2,
+          "tmin": -6.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 4.6,
+          "tmin": -4.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 3.3,
+          "tmin": -4.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": -1.1,
+          "tmin": -4.8,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 0.6,
+          "tmin": -7.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 1.2,
+          "tmin": -6.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 4.0,
+          "tmin": -4.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 3.9,
+          "tmin": -3.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 2.5,
+          "tmin": -4.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Tarragonès",
+      "municipi": "Tarragona",
+      "zona": "Camp de Tarragona i Terres de l'Ebre",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 15.5,
+          "tmin": 15.1,
+          "pluja_mm": 0.8,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 31.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 15.8,
+          "tmin": 13.9,
+          "pluja_mm": 1.6,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 26.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 15.1,
+          "tmin": 13.5,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 35.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 15.3,
+          "tmin": 14.1,
+          "pluja_mm": 1.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 18.0,
+          "cape_jkg": 29.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 16.3,
+          "tmin": 14.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 14.8,
+          "tmin": 13.7,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 24.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 13.2,
+          "tmin": 8.9,
+          "pluja_mm": 6.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 31.0,
+          "cape_jkg": 66.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 13.2,
+          "tmin": 9.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 22.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 12.7,
+          "tmin": 11.0,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 24.0,
+          "cape_jkg": 40.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 13.6,
+          "tmin": 11.2,
+          "pluja_mm": 0.4,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 21.0,
+          "cape_jkg": 24.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 11.9,
+          "tmin": 9.1,
+          "pluja_mm": 1.9,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 18.0,
+          "cape_jkg": 19.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 11.2,
+          "tmin": 9.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 11.1,
+          "tmin": 8.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 22.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 11.8,
+          "tmin": 8.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 11.5,
+          "tmin": 10.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 11.9,
+          "tmin": 10.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Baix Camp",
+      "municipi": "Reus",
+      "zona": "Camp de Tarragona i Terres de l'Ebre",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 13.2,
+          "tmin": 7.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 4.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 11.7,
+          "tmin": 7.6,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 11.8,
+          "tmin": 6.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 12.0,
+          "tmin": 7.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 4.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 13.0,
+          "tmin": 7.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 12.2,
+          "tmin": 6.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 7.8,
+          "tmin": 1.8,
+          "pluja_mm": 4.6,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 18.0,
+          "cape_jkg": 24.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 7.4,
+          "tmin": 0.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 17.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 8.2,
+          "tmin": 2.7,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 10.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 8.9,
+          "tmin": 3.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 5.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 6.9,
+          "tmin": 2.7,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 5.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 5.7,
+          "tmin": 1.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 15.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 6.7,
+          "tmin": -0.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 7.7,
+          "tmin": 0.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 8.8,
+          "tmin": 2.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 8.2,
+          "tmin": 1.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Alt Camp",
+      "municipi": "Valls",
+      "zona": "Camp de Tarragona i Terres de l'Ebre",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 14.2,
+          "tmin": 9.8,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 7.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 14.3,
+          "tmin": 10.3,
+          "pluja_mm": 0.9,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 13.4,
+          "tmin": 8.7,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 9.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 13.1,
+          "tmin": 10.3,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 14.8,
+          "tmin": 9.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 13.5,
+          "tmin": 8.7,
+          "pluja_mm": 0.8,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 21.0,
+          "cape_jkg": 17.0,
+          "cin_jkg": -8.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 9.2,
+          "tmin": 4.3,
+          "pluja_mm": 3.4,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 28.0,
+          "cape_jkg": 10.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 9.7,
+          "tmin": 3.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 27.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 10.3,
+          "tmin": 5.5,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 19.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 11.3,
+          "tmin": 5.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 8.1,
+          "tmin": 5.5,
+          "pluja_mm": 0.4,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 8.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 8.5,
+          "tmin": 4.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 8.9,
+          "tmin": 2.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 9.5,
+          "tmin": 2.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 9.7,
+          "tmin": 3.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 9.9,
+          "tmin": 4.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Conca de Barberà",
+      "municipi": "Montblanc",
+      "zona": "Camp de Tarragona i Terres de l'Ebre",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 11.7,
+          "tmin": 5.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 9.7,
+          "tmin": 6.1,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 3.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 10.3,
+          "tmin": 4.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 10.9,
+          "tmin": 5.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 4.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 10.6,
+          "tmin": 5.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 10.2,
+          "tmin": 4.3,
+          "pluja_mm": 0.3,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 6.3,
+          "tmin": 0.5,
+          "pluja_mm": 4.4,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 31.0,
+          "cape_jkg": 7.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 5.0,
+          "tmin": -0.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 31.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 7.4,
+          "tmin": 1.3,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 18.0,
+          "cape_jkg": 20.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 7.3,
+          "tmin": 1.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 18.0,
+          "cape_jkg": 5.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 5.6,
+          "tmin": 1.3,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 7.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 4.4,
+          "tmin": 0.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 21.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 5.0,
+          "tmin": -1.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 4.7,
+          "tmin": -1.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 6.3,
+          "tmin": -0.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 7.5,
+          "tmin": 0.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Priorat",
+      "municipi": "Falset",
+      "zona": "Camp de Tarragona i Terres de l'Ebre",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 13.1,
+          "tmin": 6.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 11.5,
+          "tmin": 5.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 12.1,
+          "tmin": 5.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 12.2,
+          "tmin": 5.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 12.2,
+          "tmin": 5.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 11.2,
+          "tmin": 4.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 5.8,
+          "tmin": 1.5,
+          "pluja_mm": 0.7,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 6.7,
+          "tmin": -0.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 9.7,
+          "tmin": 0.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 5.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 8.8,
+          "tmin": 2.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 6.4,
+          "tmin": 1.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 6.5,
+          "tmin": -0.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 5.7,
+          "tmin": -1.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 6.3,
+          "tmin": -0.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 7.8,
+          "tmin": 0.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 7.5,
+          "tmin": -0.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Ribera d'Ebre",
+      "municipi": "Móra d'Ebre",
+      "zona": "Camp de Tarragona i Terres de l'Ebre",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 14.8,
+          "tmin": 8.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 17.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 14.0,
+          "tmin": 7.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 13.6,
+          "tmin": 7.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 13.9,
+          "tmin": 8.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 14.4,
+          "tmin": 7.8,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 20.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 13.8,
+          "tmin": 8.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 30.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 8.0,
+          "tmin": 4.0,
+          "pluja_mm": 0.5,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 17.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 8.7,
+          "tmin": 1.3,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 38.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 10.7,
+          "tmin": 3.5,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 19.0,
+          "cape_jkg": 19.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 11.6,
+          "tmin": 5.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 11.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 8.0,
+          "tmin": 4.9,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 22.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 8.7,
+          "tmin": 2.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 39.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 8.0,
+          "tmin": 1.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 31.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 8.5,
+          "tmin": 1.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 21.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 9.9,
+          "tmin": 2.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 9.3,
+          "tmin": 2.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Terra Alta",
+      "municipi": "Gandesa",
+      "zona": "Camp de Tarragona i Terres de l'Ebre",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 14.2,
+          "tmin": 7.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 18.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 13.5,
+          "tmin": 7.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 15.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 13.1,
+          "tmin": 6.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 13.2,
+          "tmin": 6.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 5.0,
+          "cape_jkg": 1.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 14.1,
+          "tmin": 6.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 13.4,
+          "tmin": 7.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 28.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 7.5,
+          "tmin": 3.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 21.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 8.6,
+          "tmin": 1.2,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 22.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 10.0,
+          "tmin": 1.9,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 20.0,
+          "cape_jkg": 10.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 10.8,
+          "tmin": 3.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 7.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -3.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 7.6,
+          "tmin": 4.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 24.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 8.2,
+          "tmin": 1.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 35.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 7.5,
+          "tmin": 1.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 33.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 7.9,
+          "tmin": 0.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 14.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 9.2,
+          "tmin": 1.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 8.3,
+          "tmin": 0.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Baix Ebre",
+      "municipi": "Tortosa",
+      "zona": "Camp de Tarragona i Terres de l'Ebre",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 15.5,
+          "tmin": 8.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 4.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 15.2,
+          "tmin": 8.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 13.9,
+          "tmin": 7.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 14.5,
+          "tmin": 7.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 16.0,
+          "tmin": 7.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 15.9,
+          "tmin": 8.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 9.1,
+          "tmin": 4.9,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 11.4,
+          "tmin": 2.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 21.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 10.9,
+          "tmin": 3.5,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 13.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 12.4,
+          "tmin": 6.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 10.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 9.9,
+          "tmin": 5.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 17.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 9.7,
+          "tmin": 3.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 17.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 9.4,
+          "tmin": 1.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 15.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 10.6,
+          "tmin": 2.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 11.0,
+          "tmin": 3.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 10.4,
+          "tmin": 2.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    },
+    {
+      "comarca": "Montsià",
+      "municipi": "Amposta",
+      "zona": "Camp de Tarragona i Terres de l'Ebre",
+      "dies": [
+        {
+          "data": "2026-11-29",
+          "tmax": 15.5,
+          "tmin": 8.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 4.0,
+          "cin_jkg": -1.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-11-30",
+          "tmax": 15.2,
+          "tmin": 8.5,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 9.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-01",
+          "tmax": 13.9,
+          "tmin": 7.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-02",
+          "tmax": 14.5,
+          "tmin": 7.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 6.0,
+          "cape_jkg": 2.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-03",
+          "tmax": 16.0,
+          "tmin": 7.7,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-04",
+          "tmax": 15.9,
+          "tmin": 8.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 10.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-05",
+          "tmax": 9.1,
+          "tmin": 4.9,
+          "pluja_mm": 0.2,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 16.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-06",
+          "tmax": 11.4,
+          "tmin": 2.6,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 21.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-07",
+          "tmax": 10.9,
+          "tmin": 3.5,
+          "pluja_mm": 0.1,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 13.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-08",
+          "tmax": 12.4,
+          "tmin": 6.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 13.0,
+          "cape_jkg": 10.0,
+          "cin_jkg": -2.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-09",
+          "tmax": 9.9,
+          "tmin": 5.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 17.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-10",
+          "tmax": 9.7,
+          "tmin": 3.1,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 17.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-11",
+          "tmax": 9.4,
+          "tmin": 1.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 15.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-12",
+          "tmax": 10.6,
+          "tmin": 2.0,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 12.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-13",
+          "tmax": 11.0,
+          "tmin": 3.4,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        },
+        {
+          "data": "2026-12-14",
+          "tmax": 10.4,
+          "tmin": 2.9,
+          "pluja_mm": 0.0,
+          "neu_cm": 0.0,
+          "ratxa_kmh": 8.0,
+          "cape_jkg": 0.0,
+          "cin_jkg": -0.0,
+          "passos": 8
+        }
+      ]
+    }
+  ]
+}
