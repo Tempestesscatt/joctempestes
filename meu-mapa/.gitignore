@@ -1,0 +1,46 @@
+# Depend�ncies
+node_modules/
+
+# Cloudflare
+.wrangler/
+
+# Secrets i claus privades
+serviceAccountKey.json
+.env
+.env.local
+*.pem
+*.key
+
+# Logs
+logs/
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Builds
+dist/
+build/
+
+# Build / minificació
+maps/
+public/js/*.min.js.map
+
+# Codi font (NO es publica mai a GitHub)
+src/
+
+
+eines-admin/clau-servei.json
+
+
+eines-admin/node_modules/
+
+
+
+worker-visor/node_modules/
+worker-visor/.wrangler/
+
+
+obfuscar.html
+private-scripts
