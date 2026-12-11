@@ -2,13 +2,26 @@
 <html lang="ca" data-theme="dark">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>TEMPESTES.CAT · Visualització meteorològica professional</title>
 <meta name="description" content="Visor AROME d'alta resolució, radar en viu, Skew-T i paràmetres de tempestes severes per a Catalunya." />
 <meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#0a0a0a" />
+<meta property="og:title" content="TEMPESTES.CAT · El visor meteorològic d'alta resolució de Catalunya" />
+<meta property="og:description" content="Model AROME a 1,3 km, radar en viu, Skew-T i paràmetres de tempestes severes." />
+<meta property="og:image" content="https://tempestes.cat/img/hero-visor.png" />
+<meta property="og:type" content="website" />
 <link rel="icon" type="image/png" href="img/favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+<script>
+  /* Marca que hi ha JS (les animacions només amaguen contingut si el JS funciona) i aplica el tema desat. */
+  document.documentElement.classList.add('js');
+  try { var t = localStorage.getItem('tc_tema'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QDWCZ0Z9XF"></script>
 <script>
@@ -20,491 +33,674 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1675456750465139" crossorigin="anonymous"></script>
 
 <style>
-/* ===== RESET I VARIABLES ===== */
+/* ═════════════════════════ RESET I VARIABLES ═════════════════════════ */
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --bg:#ffffff; --bg-2:#f7f7f7; --card:#ffffff; --line:#e5e5e5;
-  --text:#111111; --muted:#6b6b6b; --accent:#111111; --accent-soft:#f0f0f0;
-  --shadow:0 2px 12px rgba(0,0,0,.04); --shadow-lg:0 12px 40px rgba(0,0,0,.08);
-  --r:12px; --font:'Inter',-apple-system,system-ui,sans-serif; --display:'Space Grotesk','Inter',sans-serif;
+  --bg:#ffffff; --bg-2:#f6f6f7; --card:#ffffff; --line:#e6e6e8;
+  --text:#0f0f10; --muted:#68686f; --accent:#0f0f10; --accent-soft:#f0f0f2;
+  --llamp:#d99a00; --llamp-soft:rgba(217,154,0,.12);
+  --shadow:0 1px 2px rgba(0,0,0,.04),0 4px 16px rgba(0,0,0,.04);
+  --shadow-lg:0 2px 6px rgba(0,0,0,.04),0 24px 60px rgba(0,0,0,.10);
+  --r:16px; --r-sm:12px;
+  --font:'Inter',-apple-system,system-ui,sans-serif; --display:'Space Grotesk','Inter',sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --nav-h:68px;
 }
 :root[data-theme="dark"]{
-  --bg:#0a0a0a; --bg-2:#141414; --card:#1a1a1a; --line:#2a2a2a;
-  --text:#f0f0f0; --muted:#a0a0a0; --accent:#f0f0f0; --accent-soft:#222222;
-  --shadow:0 2px 12px rgba(0,0,0,.3); --shadow-lg:0 12px 40px rgba(0,0,0,.5);
+  --bg:#0a0a0b; --bg-2:#111113; --card:#161618; --line:#26262a;
+  --text:#f2f2f3; --muted:#9d9da6; --accent:#f2f2f3; --accent-soft:#1f1f23;
+  --llamp:#ffc21a; --llamp-soft:rgba(255,194,26,.10);
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 4px 16px rgba(0,0,0,.25);
+  --shadow-lg:0 2px 6px rgba(0,0,0,.4),0 30px 70px rgba(0,0,0,.55);
 }
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6;font-size:16px;padding-top:64px;transition:background .3s,color .3s;overflow-x:hidden}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 12px);-webkit-text-size-adjust:100%}
+body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6;font-size:16px;min-width:320px;
+  overflow-x:hidden;transition:background .35s,color .35s;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
+img,video{display:block;max-width:100%}
 button{font-family:inherit;cursor:pointer}
-:focus-visible{outline:2px solid var(--text);outline-offset:2px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;line-height:1.2}
+button,a{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--llamp);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.025em;line-height:1.15}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
-/* ===== NAV ===== */
-.nav{position:fixed;top:0;left:0;right:0;height:64px;z-index:100;background:var(--bg);border-bottom:1px solid var(--line);transition:background .3s,border-color .3s}
-.nav .wrap{height:100%;display:flex;align-items:center;gap:20px}
-.logo{font-family:var(--display);font-weight:700;font-size:20px;letter-spacing:.02em;color:var(--text);flex-shrink:0}
-.logo b{font-weight:400;color:var(--muted)}
-.nav-links{display:flex;gap:2px;margin-left:auto}
-.nav-links a{font-size:13px;font-weight:500;color:var(--muted);padding:6px 14px;border-radius:20px;transition:.2s;white-space:nowrap}
-.nav-links a:hover{color:var(--text);background:var(--accent-soft)}
-.nav-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
-.icon-btn{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--text);font-size:14px;transition:.2s;display:flex;align-items:center;justify-content:center}
-.icon-btn:hover{background:var(--accent-soft);border-color:var(--muted)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 22px;border-radius:28px;font-weight:600;font-size:13px;border:1px solid transparent;transition:all .2s ease;letter-spacing:.01em;cursor:pointer}
+/* ═════════════════════════ ANIMACIONS D'ENTRADA ═════════════════════════ */
+/* Només s'amaga el contingut si hi ha JS (classe .js a <html>). */
+.js [data-r]{opacity:0;transform:translate3d(0,32px,0);
+  transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.js [data-r="left"]{transform:translate3d(-40px,0,0)}
+.js [data-r="right"]{transform:translate3d(40px,0,0)}
+.js [data-r="zoom"]{transform:scale(.94)}
+.js [data-r="fade"]{transform:none}
+.js [data-r].in{opacity:1;transform:none}
+/* Al mòbil, res no entra pels costats (evita que la pàgina s'eixampli). */
+@media (max-width:1000px){.js [data-r="left"],.js [data-r="right"]{transform:translate3d(0,32px,0)}}
+main,footer{overflow-x:clip}
+
+.js .hero [data-h]{opacity:0;transform:translate3d(0,24px,0);animation:entra 1s var(--ease) forwards;animation-delay:var(--d,0s)}
+@keyframes entra{to{opacity:1;transform:none}}
+
+/* Barra de progrés de lectura */
+.progres{position:fixed;top:0;left:0;right:0;height:2px;z-index:200;pointer-events:none}
+.progres span{display:block;height:100%;width:100%;transform-origin:0 50%;transform:scaleX(0);
+  background:linear-gradient(90deg,var(--llamp),#ff6a3d)}
+
+/* ═════════════════════════ BOTONS ═════════════════════════ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:11px 22px;min-height:44px;border-radius:999px;
+  font-weight:600;font-size:14px;border:1px solid transparent;transition:transform .25s var(--ease),opacity .2s,background .2s,border-color .2s,box-shadow .25s;
+  letter-spacing:.005em;white-space:nowrap}
+.btn i{font-size:.9em}
 .btn-primary{background:var(--text);color:var(--bg);border-color:var(--text)}
-.btn-primary:hover{opacity:.85;transform:translateY(-1px)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,.18)}
 .btn-ghost{background:transparent;border-color:var(--line);color:var(--text)}
-.btn-ghost:hover{border-color:var(--text);transform:translateY(-1px)}
-.btn-lg{padding:14px 30px;font-size:15px}
-.btn[disabled]{opacity:.4;cursor:not-allowed;transform:none!important}
-#userPill{display:none;align-items:center;gap:8px;padding:4px 12px 4px 4px;border:1px solid var(--line);border-radius:30px;font-size:13px;font-weight:500;cursor:pointer;transition:.2s}
+.btn-ghost:hover{border-color:var(--text);transform:translateY(-2px)}
+.btn-lg{padding:15px 28px;font-size:15px;min-height:52px}
+.btn .fa-arrow-right{transition:transform .25s var(--ease)}
+.btn:hover .fa-arrow-right{transform:translateX(3px)}
+.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none!important;box-shadow:none!important}
+.icon-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--text);
+  font-size:15px;transition:.2s;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.icon-btn:hover{background:var(--accent-soft);border-color:var(--muted)}
+
+/* ═════════════════════════ NAVEGACIÓ ═════════════════════════ */
+.nav{position:fixed;top:0;left:0;right:0;z-index:150;height:calc(var(--nav-h) + env(safe-area-inset-top));padding-top:env(safe-area-inset-top);
+  background:transparent;border-bottom:1px solid transparent;transition:background .35s,border-color .35s,backdrop-filter .35s}
+.nav.scrolled{background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom-color:var(--line);
+  backdrop-filter:saturate(1.6) blur(16px);-webkit-backdrop-filter:saturate(1.6) blur(16px)}
+@supports not (background:color-mix(in srgb,red 50%,blue)){.nav.scrolled{background:var(--bg)}}
+.nav .wrap{height:var(--nav-h);display:flex;align-items:center;gap:18px}
+.logo{font-family:var(--display);font-weight:700;font-size:20px;letter-spacing:.01em;white-space:nowrap;display:flex;align-items:center;gap:8px}
+.logo b{font-weight:400;color:var(--muted)}
+.logo .dot{width:8px;height:8px;border-radius:50%;background:var(--llamp);box-shadow:0 0 0 4px var(--llamp-soft)}
+.nav-links{display:flex;gap:2px;margin-left:auto}
+.nav-links a{position:relative;font-size:13.5px;font-weight:500;color:var(--muted);padding:8px 14px;border-radius:999px;transition:color .2s,background .2s;white-space:nowrap}
+.nav-links a:hover{color:var(--text);background:var(--accent-soft)}
+.nav-links a.actiu{color:var(--text)}
+.nav-links a.actiu::after{content:"";position:absolute;left:50%;bottom:2px;width:4px;height:4px;border-radius:50%;background:var(--llamp);transform:translateX(-50%)}
+.nav-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+#userPill{display:none;align-items:center;gap:8px;padding:4px 14px 4px 4px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:500;cursor:pointer;transition:.2s;max-width:190px}
 #userPill:hover{border-color:var(--text)}
-#userAvatar{width:26px;height:26px;border-radius:50%;background:var(--text);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;overflow:hidden}
+#userAvatar{width:30px;height:30px;border-radius:50%;background:var(--text);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;overflow:hidden;flex-shrink:0}
 #userAvatar img{width:100%;height:100%;object-fit:cover}
+#userDisplayName{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.menu-btn{display:none}
 
-/* ===== HERO ===== */
-.hero{position:relative;color:var(--text);padding:100px 0 140px;overflow:hidden;background:var(--bg)}
-.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 20%,var(--accent-soft) 0,transparent 60%);pointer-events:none}
-.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center;position:relative}
-.hero-badge{display:inline-flex;align-items:center;gap:10px;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:20px}
-.hero-badge::before{content:"";width:24px;height:1px;background:var(--muted)}
-.hero h1{font-size:clamp(34px,4.8vw,56px);font-weight:700;color:var(--text)}
-.hero h1 span{color:var(--muted);font-weight:400}
-.hero p.lead{margin:20px 0 32px;color:var(--muted);font-size:17px;max-width:520px;line-height:1.7}
-.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
-.hero-links{margin-top:28px;display:flex;gap:24px;font-weight:500;font-size:14px;color:var(--muted)}
-.hero-links a{transition:.2s}
-.hero-links a:hover{color:var(--text)}
+/* Menú mòbil */
+.menu-mobil{position:fixed;inset:0;z-index:140;padding:calc(var(--nav-h) + env(safe-area-inset-top) + 16px) 24px calc(24px + env(safe-area-inset-bottom));
+  background:var(--bg);display:flex;flex-direction:column;gap:6px;opacity:0;visibility:hidden;transform:translateY(-8px);
+  transition:opacity .3s var(--ease),transform .3s var(--ease),visibility 0s linear .3s}
+.menu-mobil.obert{opacity:1;visibility:visible;transform:none;transition:opacity .3s var(--ease),transform .3s var(--ease)}
+.menu-mobil a.enllac{font-family:var(--display);font-size:26px;font-weight:600;padding:12px 4px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.menu-mobil a.enllac i{font-size:16px;color:var(--muted)}
+.menu-mobil .btn{margin-top:18px;width:100%}
 
-.btn-radar{padding:8px 24px 8px 12px}
-.btn-radar .radar-png{width:36px;height:36px;object-fit:contain;flex-shrink:0;display:block}
-.btn-radar .radar-txt{display:flex;flex-direction:column;line-height:1.1;text-align:left}
-.btn-radar .radar-txt b{font-size:13.5px;font-weight:700;color:var(--text)}
-.btn-radar .radar-txt span{font-size:10.5px;color:var(--muted);font-weight:500;letter-spacing:.3px;text-transform:uppercase}
+/* ═════════════════════════ HERO ═════════════════════════ */
+.hero{position:relative;padding:calc(var(--nav-h) + 72px) 0 90px;overflow:hidden;isolation:isolate}
+.hero-fons{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.hero-fons::before{content:"";position:absolute;inset:-20% -10% auto -10%;height:120%;
+  background:radial-gradient(ellipse 50% 45% at 72% 30%,var(--llamp-soft),transparent 70%),
+             radial-gradient(ellipse 40% 40% at 15% 10%,rgba(120,120,255,.07),transparent 70%);
+  animation:respira 14s ease-in-out infinite alternate}
+.hero-fons::after{content:"";position:absolute;inset:0;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:56px 56px;opacity:.35;
+  -webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000 20%,transparent 75%)}
+@keyframes respira{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-3%,4%,0) scale(1.08)}}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:64px;align-items:center}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 8px;border:1px solid var(--line);border-radius:999px;
+  background:var(--card);font-size:12px;font-weight:600;color:var(--muted);margin-bottom:26px;box-shadow:var(--shadow)}
+.hero-badge .viu{flex-shrink:0;white-space:nowrap;display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:999px;background:var(--llamp-soft);color:var(--llamp);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+.hero-badge .viu::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;animation:batec 1.8s ease-in-out infinite}
+@keyframes batec{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
+.hero h1{font-size:clamp(38px,5.4vw,68px);font-weight:700;letter-spacing:-.04em;line-height:1.02}
+.hero h1 .suau{color:var(--muted);font-weight:500}
+.hero h1 .grad{background:linear-gradient(100deg,var(--text) 10%,var(--llamp) 120%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{margin:24px 0 34px;color:var(--muted);font-size:18px;max-width:540px;line-height:1.7}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-stats{display:grid;grid-template-columns:repeat(3,auto);gap:34px;margin-top:46px;padding-top:28px;border-top:1px solid var(--line);width:fit-content}
+.hero-stats b{display:block;font-family:var(--display);font-size:28px;font-weight:700;letter-spacing:-.03em;line-height:1.1}
+.hero-stats span{font-size:12.5px;color:var(--muted)}
 
-.frame{border:1px solid var(--line);border-radius:var(--r);background:var(--bg-2);box-shadow:var(--shadow-lg);overflow:hidden;transition:transform .4s,box-shadow .4s}
-.frame:hover{transform:translateY(-4px);box-shadow:0 20px 60px rgba(0,0,0,.12)}
-:root[data-theme="dark"] .frame:hover{box-shadow:0 20px 60px rgba(0,0,0,.6)}
-.frame-bar{display:flex;gap:6px;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--bg)}
-.frame-bar i{width:8px;height:8px;border-radius:50%;background:var(--line)}
-.shot{aspect-ratio:16/10;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:12px;text-align:center;overflow:hidden}
+.frame{position:relative;border:1px solid var(--line);border-radius:var(--r);background:var(--bg-2);box-shadow:var(--shadow-lg);overflow:hidden}
+.frame-bar{display:flex;align-items:center;gap:6px;padding:11px 14px;border-bottom:1px solid var(--line);background:var(--card)}
+.frame-bar i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.frame-bar span{margin-left:10px;font-size:11.5px;color:var(--muted);font-weight:500}
+.shot{position:relative;aspect-ratio:16/10;background:var(--accent-soft);overflow:hidden}
 .shot img{width:100%;height:100%;object-fit:cover}
+.hero-visual{position:relative;perspective:1400px}
+.hero-visual .frame{transform:rotateY(-9deg) rotateX(5deg);transform-origin:left center;transition:transform .2s linear;will-change:transform}
+.hero-visual .flota{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:var(--card);
+  border:1px solid var(--line);box-shadow:var(--shadow-lg);font-size:12.5px;font-weight:600;white-space:nowrap}
+.hero-visual .flota small{display:block;font-size:11px;color:var(--muted);font-weight:500}
+.hero-visual .flota .ic{width:32px;height:32px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:var(--llamp-soft);color:var(--llamp)}
+.hero-visual .f1{left:-28px;bottom:42px;animation:sura 6s ease-in-out infinite}
+.hero-visual .f2{right:-18px;top:-20px;animation:sura 7s ease-in-out infinite reverse}
+@keyframes sura{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 
-/* ===== SECCIONS ===== */
-section{padding:80px 0}
+/* Franja de fonts de dades */
+.fonts{border-block:1px solid var(--line);background:var(--bg-2)}
+.fonts .wrap{display:flex;align-items:center;justify-content:center;gap:14px 44px;flex-wrap:wrap;padding-block:22px;font-size:13px;color:var(--muted);font-weight:500}
+.fonts .wrap > span:first-child{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.fonts b{color:var(--text);font-weight:600;font-family:var(--display);font-size:15px;letter-spacing:-.01em}
+
+/* ═════════════════════════ SECCIONS ═════════════════════════ */
+section{padding:120px 0;position:relative}
 .sec-alt{background:var(--bg-2);border-block:1px solid var(--line)}
-.sec-head{max-width:640px;margin-bottom:44px}
-.sec-head h2{font-size:clamp(26px,3.5vw,38px);font-weight:700}
-.sec-head h2::after{content:"";display:block;width:40px;height:2px;background:var(--text);margin-top:14px;opacity:.3}
-.sec-head p{margin-top:14px;color:var(--muted);font-size:16px;line-height:1.7}
-#workspace{padding-top:0;margin-top:-80px;position:relative;z-index:2}
-#workspace .sec-head{padding-top:100px}
+.sec-head{max-width:680px;margin-bottom:56px}
+.sec-head.centre{margin-inline:auto;text-align:center}
+.etiqueta{display:inline-flex;align-items:center;gap:10px;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+.etiqueta::before{content:"";width:22px;height:2px;border-radius:2px;background:var(--llamp)}
+.sec-head h2{font-size:clamp(30px,4vw,48px);font-weight:700;letter-spacing:-.035em}
+.sec-head p{margin-top:16px;color:var(--muted);font-size:17px;line-height:1.7}
 
-/* ===== FUNCIONS ===== */
-.grid-feat{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.feat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;cursor:default}
-.feat:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:var(--muted)}
-.feat .imgbox{position:relative;overflow:hidden}
-.feat .shot{aspect-ratio:16/9;background:var(--accent-soft)}
-.feat .shot img{transition:transform .5s}
-.feat:hover .shot img{transform:scale(1.03)}
-.cat{position:absolute;top:12px;left:12px;background:var(--card);color:var(--text);font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;padding:4px 12px;border-radius:20px;box-shadow:0 2px 8px rgba(0,0,0,.08);border:1px solid var(--line)}
-.feat-body{padding:18px 22px 22px}
+/* ═════════════════════════ EINES (bento) ═════════════════════════ */
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
+.eina{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+.eina:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--muted)}
+.eina.gran{grid-column:span 7}
+.eina.mitja{grid-column:span 5}
+.eina.petita{grid-column:span 6}
+.eina .shot{aspect-ratio:16/9}
+.eina .shot img{transition:transform .8s var(--ease)}
+.eina:hover .shot img{transform:scale(1.04)}
+.eina-cos{padding:24px 26px 26px;display:flex;flex-direction:column;gap:8px;flex:1}
+.eina-cos h3{font-size:22px;font-weight:700}
+.eina-cos p{color:var(--muted);font-size:14.5px;line-height:1.65}
+.eina-cos .mes{margin-top:auto;padding-top:12px;font-size:13.5px;font-weight:600;display:inline-flex;align-items:center;gap:8px}
+.eina-cos .mes i{transition:transform .3s var(--ease)}
+.eina:hover .eina-cos .mes i{transform:translateX(4px)}
+.eina .xip{position:absolute;top:14px;left:14px;z-index:2;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  padding:5px 11px;border-radius:999px;background:rgba(10,10,11,.72);color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.eina .xip.viu{display:inline-flex;align-items:center;gap:6px}
+.eina .xip.viu::before{content:"";width:6px;height:6px;border-radius:50%;background:#ef4444;animation:batec 1.6s ease-in-out infinite}
+.eina.horitzontal{flex-direction:row}
+.eina.horitzontal .shot{flex:0 0 46%;aspect-ratio:auto;min-height:220px}
+.eina-icona{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:20px;background:var(--accent-soft);border:1px solid var(--line);margin-bottom:6px}
+
+/* ═════════════════════════ GRAELLES SENSE "ORFES" ═════════════════════════
+   Graella de 6 columnes on cada targeta n'ocupa 2 (3 per fila).
+   Si l'última fila queda amb 2 targetes, n'ocupen 3 cadascuna;
+   si en queda 1 de sola, ocupa tota l'amplada en format horitzontal. */
+.g3{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.g3 > *{grid-column:span 2;min-width:0}
+.g3 > :nth-child(3n+1):nth-last-child(2),
+.g3 > :nth-child(3n+1):nth-last-child(2) + *{grid-column:span 3}
+.g3 > :nth-child(3n+1):last-child{grid-column:1 / -1}
+
+/* ═════════════════════════ NOTÍCIES (contingut generat per noticias.py) ═════════════════════════ */
+#noticies{background:var(--bg)}
+#noticies .noti-hero{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:36px 40px 32px;margin-bottom:12px;box-shadow:var(--shadow)}
+#noticies .noti-hero::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--llamp),#ff6a3d 40%,transparent 80%)}
+#noticies .noti-hero::after{content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,var(--llamp-soft),transparent 70%);pointer-events:none}
+#noticies .noti-hero-titol{font-family:var(--display);font-size:clamp(24px,3vw,34px);font-weight:700;line-height:1.2;margin-bottom:14px;max-width:820px}
+#noticies .noti-hero-resum{font-size:16px;line-height:1.75;opacity:.88;margin-bottom:16px;max-width:860px}
+#noticies .noti-hero-periode{font-size:13px;color:var(--muted)}
+#noticies .noti-hero-periode strong{color:var(--text)}
+
+.noti-sec-titol{font-family:var(--display);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;margin:52px 0 20px;display:flex;align-items:center;gap:14px}
+.noti-sec-titol::before{content:"";width:22px;height:2px;border-radius:2px;background:var(--llamp)}
+.noti-sec-titol::after{content:"";flex:1;height:1px;background:var(--line)}
+
+/* La graella de notícies fa servir la mateixa lògica sense orfes que .g3 */
+.noti-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.noti-grid > *{grid-column:span 2;min-width:0}
+.noti-grid > :nth-child(3n+1):nth-last-child(2),
+.noti-grid > :nth-child(3n+1):nth-last-child(2) + *{grid-column:span 3}
+.noti-grid > :nth-child(3n+1):last-child{grid-column:1 / -1}
+
+.noti-card,.noti-card-zona{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+.noti-card:hover,.noti-card-zona:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--muted)}
+.noti-card-img{position:relative;aspect-ratio:16/9;background:var(--accent-soft);overflow:hidden;flex-shrink:0}
+.noti-card-zona .noti-card-img{aspect-ratio:16/8}
+.noti-card-img img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.noti-card:hover .noti-card-img img,.noti-card-zona:hover .noti-card-img img{transform:scale(1.05)}
+.noti-card-img .emoji-fallback{font-size:64px;line-height:1;opacity:.55;user-select:none}
+.noti-card-tipus{position:absolute;top:14px;left:14px;background:rgba(10,10,11,.72);color:#fff;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:5px 12px;border-radius:999px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.noti-card-gravetat{position:absolute;top:14px;right:14px;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;padding:5px 11px;border-radius:999px;border:1px solid;background:rgba(10,10,11,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.noti-card-model{position:absolute;bottom:12px;left:14px;font-size:9.5px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;padding:4px 9px;border-radius:7px;backdrop-filter:blur(8px);z-index:2}
+.noti-card-model.arome{background:rgba(88,166,255,.88);color:#fff;border:1px solid #58a6ff}
+.noti-card-model.gfs{background:rgba(10,10,11,.65);color:#d6dbe1;border:1px solid rgba(255,255,255,.2)}
+.noti-card-cos{padding:20px 22px 22px;display:flex;flex-direction:column;gap:9px;flex:1 1 auto}
+.noti-card-data{font-size:12px;color:var(--muted);font-weight:500}
+.noti-card-lloc{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.noti-card-valor{align-self:flex-start;font-family:var(--display);font-size:15px;font-weight:700;background:var(--accent-soft);border:1px solid var(--line);padding:4px 12px;border-radius:8px}
+.noti-card-desc{font-size:14px;line-height:1.65;color:var(--muted)}
+.noti-zona-nom{font-family:var(--display);font-size:19px;font-weight:700}
+.noti-destacats{list-style:none;margin:6px 0 0;padding:14px 0 0;border-top:1px dashed var(--line)}
+.noti-destacats li{font-size:13px;line-height:1.6;color:var(--muted);padding:3px 0}
+.noti-destacats li strong{color:var(--text);font-weight:600}
+.noti-setmana{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 28px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.noti-setmana.incert{background:linear-gradient(180deg,var(--accent-soft),var(--card) 60%)}
+.noti-setmana-cap{font-family:var(--display);font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.noti-setmana-cap .tag{font-size:9.5px;letter-spacing:.08em;background:var(--llamp-soft);color:var(--llamp);padding:3px 10px;border-radius:999px;margin-left:auto;font-weight:700}
+.noti-setmana p{font-size:14px;line-height:1.7;color:var(--muted);margin:4px 0}
+.noti-setmana p strong{color:var(--text);font-weight:600}
+.noti-setmana-img{position:relative;margin-top:18px;width:100%;flex:1 1 auto;min-height:130px;max-height:240px;border-radius:12px;overflow:hidden;background:var(--accent-soft);border:1px solid var(--line)}
+.noti-setmana-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.92}
+.noti-avis{background:var(--llamp-soft);border:1px solid var(--line);border-left:3px solid var(--llamp);border-radius:12px;padding:18px 22px;font-size:13.5px;line-height:1.7;color:var(--muted);margin-top:36px}
+.noti-avis strong{color:var(--text)}
+.noti-loading{display:flex;flex-direction:column;align-items:center;gap:14px;padding:60px 20px;color:var(--muted)}
+.noti-spinner{width:32px;height:32px;border:2px solid var(--line);border-top-color:var(--text);border-radius:50%;animation:gira .9s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+
+/* Targeta que queda sola a l'última fila: format horitzontal (imatge + text) */
+.noti-grid > .noti-card:nth-child(3n+1):last-child,
+.noti-grid > .noti-card-zona:nth-child(3n+1):last-child,
+.g3 > .feat:nth-child(3n+1):last-child{flex-direction:row}
+.noti-grid > .noti-card:nth-child(3n+1):last-child .noti-card-img,
+.noti-grid > .noti-card-zona:nth-child(3n+1):last-child .noti-card-img,
+.g3 > .feat:nth-child(3n+1):last-child .shot{flex:0 0 42%;aspect-ratio:auto;min-height:240px}
+.noti-grid > :nth-child(3n+1):last-child .noti-card-cos,
+.g3 > .feat:nth-child(3n+1):last-child .feat-body{justify-content:center;padding:32px 36px}
+
+/* ═════════════════════════ FUNCIONS ═════════════════════════ */
+/* 10 funcions: 5 columnes a l'ordinador (2 files exactes), 2 a la tauleta, 1 al mòbil. */
+.g5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.g5 .feat .shot{aspect-ratio:4/3}
+.g5 .feat-body{padding:16px 16px 20px}
+.g5 .feat h3{font-size:15.5px;gap:8px;align-items:flex-start;line-height:1.3}
+.g5 .feat h3 i{margin-top:2px}
+.g5 .feat p{font-size:13.5px}
+@media (max-width:1080px){.g5{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.g5 .feat .shot{aspect-ratio:16/10}.g5 .feat-body{padding:20px 22px 24px}.g5 .feat h3{font-size:17px}.g5 .feat p{font-size:14px}}
+@media (max-width:640px){.g5{grid-template-columns:minmax(0,1fr);gap:14px}}
+.feat{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+.feat:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--muted)}
+.feat .shot{aspect-ratio:16/10}
+.feat .shot img{transition:transform .8s var(--ease)}
+.feat:hover .shot img{transform:scale(1.05)}
+.feat .cat{position:absolute;top:14px;left:14px;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 11px;border-radius:999px;
+  background:rgba(10,10,11,.72);color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.feat-body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:6px}
 .feat h3{font-size:18px;font-weight:700;display:flex;align-items:center;gap:10px}
-.feat h3 i{color:var(--muted);font-size:15px;width:20px;text-align:center}
-.feat p{margin-top:6px;color:var(--muted);font-size:14px;line-height:1.6}
+.feat h3 i{color:var(--llamp);font-size:15px;width:18px;text-align:center}
+.feat p{color:var(--muted);font-size:14px;line-height:1.65}
 
-/* ===== EQUIP ===== */
-#equip{position:relative;background:var(--bg)}
-#equip .sec-head h2::after{background:var(--text)}
-.teams{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.person{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:10px;transition:transform .25s,box-shadow .25s,border-color .25s}
-.person:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:var(--muted)}
-.avatar{width:60px;height:60px;border-radius:50%;overflow:hidden;background:var(--accent-soft);color:var(--text);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;border:1px solid var(--line)}
+/* ═════════════════════════ EQUIP ═════════════════════════ */
+.equip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.persona{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px;display:flex;flex-direction:column;gap:10px;
+  box-shadow:var(--shadow);transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+.persona:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--muted)}
+.avatar{width:64px;height:64px;border-radius:50%;overflow:hidden;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;border:1px solid var(--line);margin-bottom:6px}
 .avatar img{width:100%;height:100%;object-fit:cover}
-.person h3{font-size:18px}
-.person small{color:var(--muted);font-weight:500;font-size:13px}
-.person p{color:var(--muted);font-size:14px;line-height:1.6}
-.person .links{margin-top:auto;display:flex;gap:8px;padding-top:8px}
-.person .links a{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--muted);transition:.2s;font-size:13px}
-.person .links a:hover{color:var(--bg);background:var(--text);border-color:var(--text)}
+.persona h3{font-size:19px}
+.persona small{color:var(--llamp);font-weight:600;font-size:12.5px;letter-spacing:.02em}
+.persona p{color:var(--muted);font-size:14.5px;line-height:1.65}
+.persona .links{margin-top:auto;display:flex;gap:8px;padding-top:10px}
+.persona .links a{width:38px;height:38px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--muted);transition:.25s;font-size:14px}
+.persona .links a:hover{color:var(--bg);background:var(--text);border-color:var(--text);transform:translateY(-2px)}
 
-/* ===== VÍDEO ===== */
-.video-block{margin-top:24px;position:relative;border-radius:var(--r);overflow:hidden;background:#000;box-shadow:var(--shadow-lg);aspect-ratio:16/9;border:1px solid var(--line);cursor:pointer}
-.video-block video{width:100%;height:100%;display:block;object-fit:cover}
-.video-overlay{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(180deg, rgba(0,0,0,.15) 0%, rgba(0,0,0,.55) 100%);opacity:1;transition:opacity .3s ease}
+/* Vídeo */
+.video-block{margin-top:28px;position:relative;border-radius:var(--r);overflow:hidden;background:#000;box-shadow:var(--shadow-lg);aspect-ratio:16/9;border:1px solid var(--line);cursor:pointer}
+.video-block video{width:100%;height:100%;object-fit:cover}
+.video-overlay{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.6));transition:opacity .35s}
 .video-overlay.hidden{opacity:0;pointer-events:none}
-.video-play{width:88px;height:88px;border-radius:50%;background:rgba(255,255,255,.95);color:#111;display:flex;align-items:center;justify-content:center;font-size:32px;border:none;cursor:pointer;box-shadow:0 8px 40px rgba(0,0,0,.5);transition:transform .25s ease,box-shadow .25s ease;padding-left:6px}
-.video-play:hover{transform:scale(1.08);box-shadow:0 12px 50px rgba(0,0,0,.6)}
-.video-play i{color:#111;font-size:30px}
-.video-title{position:absolute;bottom:24px;left:28px;right:28px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6)}
-.video-title h3{font-family:var(--display);font-size:22px;font-weight:700;margin:0 0 4px;color:#fff}
-.video-title p{font-size:13.5px;opacity:.9;margin:0;line-height:1.5;max-width:600px}
-.video-badge{position:absolute;top:20px;left:20px;background:rgba(255,255,255,.12);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.25);color:#fff;font-size:11px;font-weight:700;padding:6px 14px;border-radius:20px;text-transform:uppercase;letter-spacing:1.5px;display:inline-flex;align-items:center;gap:8px}
-.video-badge::before{content:"";width:8px;height:8px;border-radius:50%;background:#ef4444;box-shadow:0 0 0 4px rgba(239,68,68,.25);animation:pulse 1.6s ease-in-out infinite}
-@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.2);opacity:.7}}
-.video-controls{position:absolute;bottom:0;left:0;right:0;z-index:3;padding:14px 20px;display:flex;align-items:center;gap:12px;background:linear-gradient(0deg, rgba(0,0,0,.75) 0%, transparent 100%);opacity:0;transition:opacity .25s ease}
-.video-block:hover .video-controls,
-.video-block.playing .video-controls{opacity:1}
-.video-controls button{background:transparent;border:none;color:#fff;font-size:16px;cursor:pointer;padding:6px;border-radius:50%;transition:.2s;width:36px;height:36px;display:flex;align-items:center;justify-content:center}
+.video-play{width:92px;height:92px;border-radius:50%;background:rgba(255,255,255,.96);color:#111;display:flex;align-items:center;justify-content:center;border:none;box-shadow:0 10px 40px rgba(0,0,0,.5);transition:transform .3s var(--ease);padding-left:6px;position:relative}
+.video-play::before{content:"";position:absolute;inset:-10px;border-radius:50%;border:1px solid rgba(255,255,255,.4);animation:ona 2.4s ease-out infinite}
+@keyframes ona{from{transform:scale(.9);opacity:1}to{transform:scale(1.35);opacity:0}}
+.video-play:hover{transform:scale(1.08)}
+.video-play i{font-size:30px;color:#111}
+.video-title{position:absolute;bottom:28px;left:32px;right:32px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.video-title h3{font-size:26px;font-weight:700;margin-bottom:6px;color:#fff}
+.video-title p{font-size:14px;opacity:.9;line-height:1.5;max-width:620px}
+.video-badge{position:absolute;top:20px;left:20px;z-index:3;background:rgba(255,255,255,.12);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.25);color:#fff;font-size:11px;font-weight:700;padding:6px 14px;border-radius:999px;text-transform:uppercase;letter-spacing:.12em;display:inline-flex;align-items:center;gap:8px}
+.video-badge::before{content:"";width:7px;height:7px;border-radius:50%;background:#ef4444;animation:batec 1.6s ease-in-out infinite}
+.video-controls{position:absolute;bottom:0;left:0;right:0;z-index:3;padding:14px 20px;display:flex;align-items:center;gap:12px;background:linear-gradient(0deg,rgba(0,0,0,.75),transparent);opacity:0;transition:opacity .25s}
+.video-block:hover .video-controls,.video-block.playing .video-controls{opacity:1}
+.video-controls button{background:transparent;border:none;color:#fff;font-size:16px;border-radius:50%;width:38px;height:38px;display:flex;align-items:center;justify-content:center;transition:.2s;flex-shrink:0}
 .video-controls button:hover{background:rgba(255,255,255,.15)}
-.video-progress{flex:1;height:5px;background:rgba(255,255,255,.25);border-radius:3px;cursor:pointer;position:relative;overflow:hidden}
-.video-progress-bar{height:100%;background:#fff;border-radius:3px;width:0%;transition:width .1s linear}
-.video-time{color:#fff;font-size:12px;font-variant-numeric:tabular-nums;font-weight:500}
+.video-progress{flex:1;height:5px;background:rgba(255,255,255,.25);border-radius:3px;cursor:pointer;overflow:hidden}
+.video-progress-bar{height:100%;width:0;background:var(--llamp);border-radius:3px}
+.video-time{color:#fff;font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
 
-/* ===== PLANS ===== */
-.toggle{display:flex;width:fit-content;margin-bottom:32px;padding:4px;border:1px solid var(--line);border-radius:30px;background:var(--card)}
-.toggle button{padding:8px 22px;border:0;border-radius:30px;background:transparent;color:var(--muted);font-weight:600;font-size:13px;transition:.2s}
+/* ═════════════════════════ PLANS ═════════════════════════ */
+.avis-plans{display:flex;align-items:center;gap:14px;padding:16px 20px;margin-bottom:28px;border-radius:14px;background:var(--llamp-soft);border:1px solid var(--line);font-size:14px;color:var(--muted);line-height:1.55}
+.avis-plans i{color:var(--llamp);font-size:18px;flex-shrink:0}
+.avis-plans b{color:var(--text)}
+.toggle{display:flex;width:fit-content;margin-bottom:32px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.toggle button{padding:9px 22px;border:0;border-radius:999px;background:transparent;color:var(--muted);font-weight:600;font-size:13px;transition:.25s}
 .toggle button.on{background:var(--text);color:var(--bg)}
-.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:stretch}
-.plan{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px 22px;display:flex;flex-direction:column;gap:10px;position:relative;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s}
-.plan:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:var(--muted)}
-.plan.pop{border:2px solid var(--text)}
-.pop-tag{position:absolute;top:-11px;left:20px;background:var(--text);color:var(--bg);font-size:11px;font-weight:600;padding:3px 12px;border-radius:20px}
-.plan h3{font-size:18px}
-.price{font-family:var(--display);font-size:30px;font-weight:700}
-.price small{font-family:var(--font);font-size:13px;color:var(--muted);font-weight:400}
-.plan .sub{color:var(--muted);font-size:12px;min-height:18px}
-.plan ul{list-style:none;display:flex;flex-direction:column;gap:8px;font-size:13px;margin:6px 0 14px}
-.plan li{display:flex;gap:8px;align-items:flex-start;color:var(--muted)}
-.plan li i{color:var(--text);margin-top:3px;font-size:12px;opacity:.6}
-.plan li.no,.plan li.no i{color:var(--muted);opacity:.4}
+.toggle button{display:inline-flex;align-items:center;gap:7px}
+.toggle button .fa-bolt{font-size:11px;color:var(--llamp)}
+.toggle-tag{font-size:10px;font-weight:700;padding:2px 7px;border-radius:999px;background:var(--llamp-soft);color:var(--llamp);letter-spacing:.02em}
+.toggle-tag:empty{display:none}
+.toggle button.on .toggle-tag{background:color-mix(in srgb,var(--bg) 18%,transparent);color:var(--bg)}
+.toggle button.on .fa-bolt{color:var(--bg)}
+.temporada-info{display:flex;gap:16px;align-items:flex-start;padding:20px 22px;margin:-12px 0 30px;border:1px solid var(--line);border-radius:14px;background:var(--card);box-shadow:var(--shadow)}
+.temporada-info[hidden]{display:none}
+.temporada-info .ti-ico{width:44px;height:44px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:var(--llamp-soft);color:var(--llamp);font-size:19px}
+.temporada-info b{display:block;font-family:var(--display);font-size:17px;margin-bottom:4px}
+.temporada-info p{font-size:14px;color:var(--muted);line-height:1.6}
+.price small.per-temp{display:block;margin-top:4px;font-size:12.5px}
+.price .abans{font-family:var(--font);font-size:15px;font-weight:500;color:var(--muted);text-decoration:line-through;margin-left:6px;letter-spacing:0}
+.plan .estalvi-tag{display:inline-block;margin-left:6px;font-size:10.5px;font-weight:700;color:var(--llamp);background:var(--llamp-soft);padding:2px 8px;border-radius:999px}
+.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:stretch}
+.plan{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px 24px;display:flex;flex-direction:column;gap:10px;
+  box-shadow:var(--shadow);transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+.plan:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--muted)}
+.plan.pop{border:1.5px solid var(--text)}
+.pop-tag{position:absolute;top:-12px;left:22px;background:var(--text);color:var(--bg);font-size:11px;font-weight:700;padding:4px 12px;border-radius:999px}
+.plan-cap{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.plan h3{font-size:19px}
+.aviat-tag{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--llamp);background:var(--llamp-soft);padding:3px 9px;border-radius:999px}
+.price{font-family:var(--display);font-size:34px;font-weight:700;letter-spacing:-.03em}
+.price small{font-family:var(--font);font-size:13px;color:var(--muted);font-weight:400;letter-spacing:0}
+.plan .sub{color:var(--muted);font-size:12.5px;min-height:19px}
+.plan ul{list-style:none;display:flex;flex-direction:column;gap:9px;font-size:13.5px;margin:8px 0 18px}
+.plan li{display:flex;gap:9px;align-items:flex-start;color:var(--muted)}
+.plan li i{color:var(--text);margin-top:4px;font-size:12px;opacity:.7}
+.plan li.no{opacity:.45}
 .plan .btn{margin-top:auto;width:100%}
 
-/* ===== CONTACTE ===== */
-.contact-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;align-items:stretch}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;box-shadow:var(--shadow);transition:border-color .2s}
-.card:hover{border-color:var(--muted)}
-.card h3{font-size:20px;margin-bottom:4px}
-.card > p.sub{color:var(--muted);font-size:14px;margin-bottom:20px}
+/* ═════════════════════════ CONTACTE ═════════════════════════ */
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:32px;box-shadow:var(--shadow)}
+.card h3{font-size:21px;margin-bottom:4px}
+.card > p.sub{color:var(--muted);font-size:14px;margin-bottom:22px}
 .field{margin-bottom:14px}
-.field label{display:block;font-weight:500;font-size:13px;margin-bottom:5px;color:var(--muted)}
-.field input[type=text],.field input[type=email],.field select,.field textarea{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:14px;background:var(--bg);color:var(--text);transition:border-color .2s,box-shadow .2s}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--text);box-shadow:0 0 0 3px var(--accent-soft)}
-.field textarea{resize:vertical;min-height:100px}
-.field select{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236b6b6b' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+.field label{display:block;font-weight:500;font-size:13px;margin-bottom:6px;color:var(--muted)}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-family:inherit;font-size:14.5px;background:var(--bg);color:var(--text);transition:border-color .2s,box-shadow .2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--text);box-shadow:0 0 0 4px var(--accent-soft)}
+.field textarea{resize:vertical;min-height:110px}
+.field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%239d9da6' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
 .field select option{background:var(--bg);color:var(--text)}
-.check{display:flex;gap:10px;align-items:flex-start;margin:4px 0 18px;font-size:12.5px;color:var(--muted);line-height:1.5}
+.check{display:flex;gap:10px;align-items:flex-start;margin:6px 0 20px;font-size:12.5px;color:var(--muted);line-height:1.5}
 .check input{width:16px;height:16px;margin-top:3px;accent-color:var(--text);flex-shrink:0}
 .check a{color:var(--text);text-decoration:underline;text-underline-offset:2px}
 #contactFeedback{margin-top:12px;text-align:center;font-weight:500;display:none;font-size:13px}
-.side-stack{display:flex;flex-direction:column;gap:16px}
-.contact-item{display:flex;gap:12px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);transition:border-color .2s,transform .2s}
-a.contact-item:hover{border-color:var(--text);transform:translateX(2px)}
-.contact-item i{width:36px;height:36px;border-radius:50%;background:var(--accent-soft);color:var(--text);display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0}
-.contact-item b{display:block;font-size:13.5px;font-weight:600}
-.contact-item span{font-size:12px;color:var(--muted)}
-.previsualitzacio{background:var(--bg-2);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-top:14px;font-size:12px;color:var(--muted);line-height:1.5}
-.previsualitzacio .titol{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--text);margin-bottom:6px;display:flex;align-items:center;gap:6px;opacity:.7}
+.previsualitzacio{background:var(--bg-2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:16px;font-size:12px;color:var(--muted);line-height:1.5}
+.previsualitzacio .titol{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--text);margin-bottom:6px;display:flex;align-items:center;gap:6px;opacity:.75}
 .previsualitzacio .linia{display:flex;gap:8px;margin-bottom:3px;flex-wrap:wrap}
-.previsualitzacio .linia .etiqueta{color:var(--muted);min-width:60px;flex-shrink:0}
+.previsualitzacio .linia .etiq{min-width:60px}
 .previsualitzacio .linia strong{color:var(--text);font-weight:600;word-break:break-word}
+.side-stack{display:flex;flex-direction:column;gap:12px}
+.contact-item{display:flex;gap:14px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);box-shadow:var(--shadow);transition:border-color .25s,transform .3s var(--ease)}
+.contact-item:hover{border-color:var(--text);transform:translateX(4px)}
+.contact-item i{width:42px;height:42px;border-radius:12px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
+.contact-item b{display:block;font-size:14.5px;font-weight:600}
+.contact-item span{font-size:12.5px;color:var(--muted)}
 
-/* ===== FOOTER ===== */
-footer{padding:48px 0 28px;border-top:1px solid var(--line);background:var(--bg)}
-.foot-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-bottom:32px}
-.foot-grid h4{font-size:14px;margin-bottom:12px;color:var(--text);font-weight:600}
-.foot-grid a{display:block;color:var(--muted);font-size:13.5px;margin-bottom:8px;transition:.2s}
+/* ═════════════════════════ CTA FINAL ═════════════════════════ */
+.cta-final{padding:120px 0}
+.cta-caixa{position:relative;overflow:hidden;border-radius:24px;padding:70px 40px;text-align:center;background:var(--text);color:var(--bg);isolation:isolate}
+.cta-caixa::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 60% 80% at 50% 0%,rgba(255,194,26,.35),transparent 70%)}
+.cta-caixa h2{font-size:clamp(28px,4vw,46px);font-weight:700;letter-spacing:-.035em;max-width:720px;margin:0 auto}
+.cta-caixa p{margin:16px auto 30px;max-width:520px;opacity:.75;font-size:16.5px}
+.cta-caixa .btn-primary{background:var(--bg);color:var(--text);border-color:var(--bg)}
+.cta-caixa .btn-ghost{color:var(--bg);border-color:color-mix(in srgb,var(--bg) 35%,transparent)}
+.cta-caixa .btn-ghost:hover{border-color:var(--bg)}
+.cta-caixa .hero-actions{justify-content:center}
+
+/* ═════════════════════════ PEU ═════════════════════════ */
+footer{padding:64px 0 32px;border-top:1px solid var(--line);background:var(--bg-2)}
+.foot-grid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:32px;margin-bottom:44px}
+.foot-grid .marca p{color:var(--muted);font-size:13.5px;margin-top:12px;max-width:280px;line-height:1.65}
+.foot-grid h4{font-size:13px;margin-bottom:14px;font-weight:600;letter-spacing:0}
+.foot-grid a{display:block;color:var(--muted);font-size:13.5px;margin-bottom:9px;transition:color .2s}
 .foot-grid a:hover{color:var(--text)}
-.foot-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px}
+.foot-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px}
 
-/* ===== COOKIES ===== */
-#cookieBanner{display:none;position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:720px;margin:0 auto;padding:14px 18px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow-lg);gap:12px;align-items:center;flex-wrap:wrap;font-size:13.5px}
-#cookieBanner.on{display:flex}
+/* ═════════════════════════ COOKIES ═════════════════════════ */
+#cookieBanner{display:none;position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:720px;margin:0 auto;padding:14px 18px;border-radius:16px;
+  background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow-lg);gap:12px;align-items:center;flex-wrap:wrap;font-size:13.5px}
+#cookieBanner.on{display:flex;animation:entra .5s var(--ease) both}
 #cookieBanner span{flex:1;min-width:200px;color:var(--muted)}
 
-/* ===== PURCHASE TOAST ===== */
-.purchase-toast{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%) scale(.9);z-index:99999;background:var(--card);border:2px solid var(--text);border-radius:18px;padding:36px 44px;box-shadow:0 24px 80px rgba(0,0,0,.5);text-align:center;opacity:0;pointer-events:none;transition:opacity .3s ease,transform .35s cubic-bezier(.4,0,.2,1);max-width:400px;width:calc(100vw - 32px)}
-.purchase-toast.visible{opacity:1;transform:translate(-50%,-50%) scale(1);pointer-events:auto}
-.purchase-toast .pt-icon{width:72px;height:72px;border-radius:50%;background:#22c55e;color:#fff;display:flex;align-items:center;justify-content:center;font-size:36px;margin:0 auto 18px;animation:pt-pop .5s cubic-bezier(.4,0,.2,1)}
-@keyframes pt-pop{0%{transform:scale(0)}60%{transform:scale(1.15)}100%{transform:scale(1)}}
-.purchase-toast h3{font-family:var(--display);font-size:24px;font-weight:700;margin:0 0 10px;color:var(--text)}
-.purchase-toast p{font-size:14px;color:var(--muted);margin:0 0 6px;line-height:1.5}
-.purchase-toast .pt-plan{display:inline-block;margin-top:16px;padding:8px 20px;background:var(--accent-soft);border:1px solid var(--line);border-radius:24px;font-size:14px;font-weight:700;color:var(--text);text-transform:uppercase;letter-spacing:.8px}
-.purchase-toast .pt-close{margin-top:22px;padding:12px 32px;background:var(--text);color:var(--bg);border:none;border-radius:26px;font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;transition:opacity .2s;letter-spacing:.3px}
-.purchase-toast .pt-close:hover{opacity:.85}
-
-/* ============================================================
-   NOTÍCIES METEOROLÒGIQUES
-   ============================================================ */
-#noticies { padding: 90px 0 60px; background: var(--bg); border-bottom: 1px solid var(--line); position: relative; }
-#noticies .noticies-head { max-width: 720px; margin-bottom: 36px; }
-#noticies .noticies-badge { display: inline-flex; align-items: center; gap: 10px; font-size: 11px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
-#noticies .noticies-badge::before { content: ""; width: 24px; height: 1px; background: var(--muted); }
-#noticies h2 { font-family: var(--display); font-size: clamp(26px, 3.5vw, 40px); font-weight: 700; color: var(--text); }
-#noticies .noticies-sub { margin-top: 14px; color: var(--muted); font-size: 16px; line-height: 1.7; }
-
-#noticies .noti-hero { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 28px 28px 24px; margin-bottom: 24px; box-shadow: var(--shadow); position: relative; overflow: hidden; }
-#noticies .noti-hero::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--accent), transparent); }
-#noticies .noti-hero-titol { font-family: var(--display); font-size: clamp(22px, 2.8vw, 30px); font-weight: 700; color: var(--text); line-height: 1.25; margin-bottom: 12px; }
-#noticies .noti-hero-resum { font-size: 15.5px; line-height: 1.7; color: var(--text); opacity: .9; margin-bottom: 12px; }
-#noticies .noti-hero-periode { font-size: 12.5px; color: var(--muted); }
-#noticies .noti-hero-periode strong { color: var(--text); }
-
-.noti-sec-titol { font-family: var(--display); font-size: 13px; font-weight: 700; color: var(--text); text-transform: uppercase; letter-spacing: 1.4px; margin: 32px 0 16px; display: flex; align-items: center; gap: 10px; }
-.noti-sec-titol::before { content: ""; width: 3px; height: 16px; background: var(--accent); border-radius: 2px; opacity: .6; }
-
-.noti-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-@media (max-width: 900px) { .noti-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 600px) { .noti-grid { grid-template-columns: 1fr; } }
-
-.noti-card, .noti-card-zona { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; box-shadow: var(--shadow); transition: transform .25s, box-shadow .25s, border-color .25s; min-width: 0; }
-.noti-card:hover, .noti-card-zona:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); border-color: var(--muted); }
-
-.noti-card-img { position: relative; aspect-ratio: 16 / 9; background: var(--accent-soft); overflow: hidden; display: flex; align-items: center; justify-content: center; }
-.noti-card-zona .noti-card-img { aspect-ratio: 16 / 7; }
-.noti-card-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s; }
-.noti-card:hover .noti-card-img img { transform: scale(1.04); }
-.noti-card-img .emoji-fallback { font-size: 64px; line-height: 1; opacity: .55; user-select: none; }
-
-.noti-card-tipus { position: absolute; top: 12px; left: 12px; background: rgba(0,0,0,.7); color: #fff; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .6px; padding: 4px 12px; border-radius: 20px; backdrop-filter: blur(6px); }
-.noti-card-gravetat { position: absolute; top: 12px; right: 12px; font-size: 9.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .6px; padding: 4px 10px; border-radius: 20px; border: 1px solid; backdrop-filter: blur(6px); background: rgba(0,0,0,.5); }
-.noti-card-model { position: absolute; bottom: 12px; left: 12px; font-size: 9px; font-weight: 800; text-transform: uppercase; letter-spacing: .8px; padding: 3px 8px; border-radius: 6px; backdrop-filter: blur(6px); z-index: 2; box-shadow: 0 2px 8px rgba(0,0,0,.3); }
-.noti-card-model.arome { background: rgba(88, 166, 255, 0.85); color: #fff; border: 1px solid #58a6ff; }
-.noti-card-model.gfs { background: rgba(0, 0, 0, 0.6); color: #c9d1d9; border: 1px solid rgba(255, 255, 255, 0.2); }
-
-.noti-card-cos { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1 1 auto; }
-.noti-card-data { font-size: 11.5px; color: var(--muted); font-weight: 500; letter-spacing: .2px; }
-.noti-card-lloc { font-size: 12.5px; color: var(--text); font-weight: 700; text-transform: uppercase; letter-spacing: .3px; }
-.noti-card-valor { display: inline-block; align-self: flex-start; font-size: 12px; font-weight: 700; color: var(--text); background: var(--accent-soft); border: 1px solid var(--line); padding: 3px 10px; border-radius: 6px; }
-.noti-card-desc { font-size: 13.5px; line-height: 1.6; color: var(--muted); }
-
-.noti-card-zona .noti-card-cos { padding: 18px 20px 20px; gap: 10px; }
-.noti-card-zona .noti-zona-nom { font-family: var(--display); font-size: 17px; font-weight: 700; color: var(--text); }
-.noti-destacats { list-style: none; margin: 4px 0 0; padding: 12px 0 0; border-top: 1px dashed var(--line); }
-.noti-destacats li { font-size: 12.5px; line-height: 1.55; color: var(--muted); padding: 3px 0; }
-.noti-destacats li strong { color: var(--text); font-weight: 600; }
-
-.noti-setmana { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 20px 22px; box-shadow: var(--shadow); display: flex; flex-direction: column; }
-.noti-setmana.incert { background: linear-gradient(180deg, var(--accent-soft), var(--card)); border-color: var(--muted); }
-.noti-setmana-cap { font-family: var(--display); font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--text); margin-bottom: 12px; display: flex; align-items: center; gap: 10px; }
-.noti-setmana-cap .tag { font-size: 9px; text-transform: uppercase; letter-spacing: .6px; background: var(--accent-soft); color: var(--muted); padding: 2px 8px; border-radius: 20px; border: 1px solid var(--line); margin-left: auto; font-weight: 700; }
-.noti-setmana p { font-size: 13.5px; line-height: 1.65; color: var(--muted); margin: 4px 0; }
-.noti-setmana p strong { color: var(--text); font-weight: 600; }
-.noti-setmana-img { margin-top: 16px; width: 100%; flex: 1 1 auto; min-height: 120px; max-height: 250px; border-radius: 8px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: var(--accent-soft); border: 1px solid var(--line); position: relative; }
-.noti-setmana-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.9; }
-
-.noti-avis { background: var(--accent-soft); border: 1px solid var(--line); border-left: 3px solid var(--muted); border-radius: 10px; padding: 16px 20px; font-size: 13px; line-height: 1.65; color: var(--muted); margin-top: 28px; }
-.noti-avis strong { color: var(--text); font-weight: 700; }
-
-.noti-loading { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 60px 20px; color: var(--muted); font-size: 14px; }
-.noti-spinner { width: 32px; height: 32px; border: 2px solid var(--line); border-top-color: var(--text); border-radius: 50%; animation: notiGira .9s linear infinite; }
-@keyframes notiGira { to { transform: rotate(360deg); } }
-
-@media (max-width: 1000px) { #noticies { padding: 70px 0 40px; } }
-@media (max-width: 700px) { #noticies { padding: 56px 0 30px; } #noticies .noti-hero { padding: 20px 20px 18px; } }
-
-/* ===== RESPONSIVE GENERAL ===== */
-@media(max-width:1000px){
-  .hero .wrap{grid-template-columns:1fr;gap:40px}
-  .teams{grid-template-columns:1fr}
-  .plans{grid-template-columns:1fr 1fr}
-  .contact-grid{grid-template-columns:1fr}
-  .nav-links{display:none}
+/* ═════════════════════════ RESPONSIVE ═════════════════════════ */
+@media (max-width:1080px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:56px}
+  .hero-visual{max-width:760px}
+  .hero-visual .frame{transform:none!important}
+  .bento .eina.gran,.bento .eina.mitja{grid-column:span 12}
+  .eina.gran.horitzontal{flex-direction:column}
+  .eina.gran.horitzontal .shot{flex:none;aspect-ratio:16/9;min-height:0}
+  .plans{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:repeat(3,1fr)}
+  .foot-grid .marca{grid-column:1/-1}
+}
+@media (max-width:1000px){
+  .nav-links,.btn-launch{display:none}
+  .menu-btn{display:flex}
   .nav-actions{margin-left:auto}
-  .hero{padding:80px 0 120px}
+  #btnGoogleLogin{width:40px;height:40px;min-height:0;padding:0;font-size:0;gap:0}
+  #btnGoogleLogin i{font-size:15px}
+  #userDisplayName{display:none}
+  #userPill{padding:4px}
 }
-@media(max-width:700px){
-  .grid-feat,.plans,.foot-grid{grid-template-columns:1fr}
-  .hero{padding:60px 0 100px}section{padding:56px 0}
-  .btn-launch{display:none}
-  .hero h1{font-size:clamp(28px,7vw,40px)}
-  .hero-actions{display:grid;grid-template-columns:1fr;gap:10px}
-  .hero-actions .btn{width:100%;min-width:0;justify-content:center}
-  .btn-radar{justify-content:center}
-  .purchase-toast{padding:28px 24px}
-  .purchase-toast h3{font-size:20px}
-  .video-play{width:68px;height:68px;font-size:24px}
-  .video-play i{font-size:22px}
-  .video-title{bottom:16px;left:18px;right:18px}
-  .video-title h3{font-size:17px}
+@media (max-width:900px){
+  section{padding:90px 0}
+  .g3,.noti-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3 > *,.noti-grid > *,
+  .g3 > :nth-child(3n+1):nth-last-child(2),.g3 > :nth-child(3n+1):nth-last-child(2) + *,
+  .noti-grid > :nth-child(3n+1):nth-last-child(2),.noti-grid > :nth-child(3n+1):nth-last-child(2) + *,
+  .g3 > :nth-child(3n+1):last-child,.noti-grid > :nth-child(3n+1):last-child{grid-column:auto}
+  .g3 > :nth-child(odd):last-child,.noti-grid > :nth-child(odd):last-child{grid-column:1 / -1}
+  /* Desfem el format horitzontal de 3 columnes i l'apliquem a l'orfe de 2 columnes */
+  .noti-grid > .noti-card:nth-child(3n+1):last-child,.noti-grid > .noti-card-zona:nth-child(3n+1):last-child,.g3 > .feat:nth-child(3n+1):last-child{flex-direction:column}
+  .noti-grid > .noti-card:nth-child(3n+1):last-child .noti-card-img,.noti-grid > .noti-card-zona:nth-child(3n+1):last-child .noti-card-img{flex:none;aspect-ratio:16/8;min-height:0}
+  .g3 > .feat:nth-child(3n+1):last-child .shot{flex:none;aspect-ratio:16/10;min-height:0}
+  .noti-grid > :nth-child(3n+1):last-child .noti-card-cos,.g3 > .feat:nth-child(3n+1):last-child .feat-body{padding:20px 22px 22px}
+  .noti-grid > .noti-card:nth-child(odd):last-child,.noti-grid > .noti-card-zona:nth-child(odd):last-child,.g3 > .feat:nth-child(odd):last-child{flex-direction:row}
+  .noti-grid > .noti-card:nth-child(odd):last-child .noti-card-img,.noti-grid > .noti-card-zona:nth-child(odd):last-child .noti-card-img,.g3 > .feat:nth-child(odd):last-child .shot{flex:0 0 46%;aspect-ratio:auto;min-height:220px}
+  .noti-grid > :nth-child(odd):last-child .noti-card-cos,.g3 > .feat:nth-child(odd):last-child .feat-body{justify-content:center;padding:26px 28px}
+  .equip{grid-template-columns:minmax(0,1fr)}
+  .persona{display:grid;grid-template-columns:auto 1fr;column-gap:20px;align-items:start}
+  .persona .avatar{grid-row:span 4}
+  .persona .links{grid-column:2}
+  .contact-grid{grid-template-columns:minmax(0,1fr)}
+  .eina.petita{grid-column:span 12}
+}
+@media (max-width:640px){
+  :root{--nav-h:60px}
+  body{font-size:15px}
+  .wrap{padding:0 18px}
+  .logo{font-size:17px}
+  .logo .dot{display:none}
+  .icon-btn,#btnGoogleLogin{width:38px;height:38px}
+  section{padding:72px 0}
+  .sec-head{margin-bottom:36px}
+  .sec-head p{font-size:15.5px}
+  .hero{padding:calc(var(--nav-h) + 36px) 0 60px}
+  .hero-badge{font-size:11px;margin-bottom:20px;line-height:1.35;border-radius:16px;padding:6px 12px 6px 6px}
+  .hero h1{font-size:clamp(34px,10vw,44px)}
+  .hero p.lead{font-size:16px;margin:18px 0 26px}
+  .hero-actions{display:grid;grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:100%;margin-top:36px}
+  .hero-stats b{font-size:22px}
+  .hero-stats span{font-size:11.5px;line-height:1.35;display:block}
+  .hero-visual .flota{display:none}
+  .fonts .wrap{gap:10px 22px;font-size:12px}
+  .fonts .wrap > span:first-child{width:100%;text-align:center}
+  .bento{gap:14px}
+  .eina-cos{padding:20px}
+  .eina-cos h3{font-size:19px}
+  .g3,.noti-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+  .g3 > *,.noti-grid > *,.g3 > :nth-child(odd):last-child,.noti-grid > :nth-child(odd):last-child{grid-column:auto}
+  .noti-grid > .noti-card:nth-child(odd):last-child,.noti-grid > .noti-card-zona:nth-child(odd):last-child,.g3 > .feat:nth-child(odd):last-child{flex-direction:column}
+  .noti-grid > .noti-card:nth-child(odd):last-child .noti-card-img,.noti-grid > .noti-card-zona:nth-child(odd):last-child .noti-card-img{flex:none;aspect-ratio:16/9;min-height:0}
+  .g3 > .feat:nth-child(odd):last-child .shot{flex:none;aspect-ratio:16/10;min-height:0}
+  .noti-grid > :nth-child(odd):last-child .noti-card-cos,.g3 > .feat:nth-child(odd):last-child .feat-body{padding:18px}
+  #noticies .noti-hero{padding:24px 20px 22px}
+  .noti-sec-titol{margin:40px 0 16px}
+  .noti-card-cos{padding:18px}
+  .noti-setmana{padding:22px 20px}
+  .persona{display:flex;padding:24px}
+  .plans{grid-template-columns:minmax(0,1fr)}
+  .toggle{width:100%}
+  .toggle button{flex:1;padding:9px 4px;font-size:12px;white-space:nowrap;justify-content:center;gap:5px}
+  .toggle button .fa-bolt{display:none}
+  .toggle-tag{padding:2px 5px;font-size:9.5px}
+  .temporada-info{padding:16px;gap:12px}
+  .temporada-info .ti-ico{width:38px;height:38px;font-size:16px}
+  .avis-plans{align-items:flex-start;font-size:13.5px}
+  .card{padding:24px 20px}
+  .field input,.field select,.field textarea{font-size:16px}
+  .video-block{aspect-ratio:4/3}
+  .video-play{width:70px;height:70px}
+  .video-play i{font-size:24px}
+  .video-title{bottom:56px;left:18px;right:18px}
+  .video-title h3{font-size:18px}
   .video-title p{font-size:12px}
-  .video-badge{top:14px;left:14px;font-size:10px;padding:5px 10px}
-  .wrap{padding:0 16px}
+  .video-controls{gap:6px;padding:8px 10px}
+  .video-controls button{width:34px;height:34px}
+  .video-time{font-size:10.5px}
+  .cta-final{padding:72px 0}
+  .cta-caixa{padding:48px 22px;border-radius:20px}
+  .cta-caixa .hero-actions{display:grid}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:26px}
+  #cookieBanner{left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));font-size:12.5px}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
-
-/* ===== POLIT FINAL: PRIORITAT VISOR/RADAR + MÒBIL ===== */
-html { -webkit-text-size-adjust: 100%; }
-body { min-width: 320px; }
-button, a { -webkit-tap-highlight-color: transparent; }
-.nav { padding-top: env(safe-area-inset-top); }
-.nav .wrap { gap: 12px; }
-.logo { white-space: nowrap; }
-.hero { padding: 54px 0 62px; }
-.hero + .hero { padding-top: 18px; }
-.hero .wrap { gap: clamp(24px, 4vw, 48px); }
-.hero .frame { min-width: 0; }
-.hero .shot img { object-fit: cover; }
-.hero-actions .btn { min-height: 48px; }
-#noticies { padding-top: 58px; }
-#workspace { margin-top: 0; padding-top: 72px; }
-#workspace .sec-head { padding-top: 0; }
-@media (max-width: 1000px) {
-  body { padding-top: 60px; }
-  .nav { height: 60px; }
-  .nav .wrap { padding-inline: 16px; gap: 10px; }
-  .nav-actions { gap: 7px; }
-  #btnGoogleLogin { width: 38px; height: 38px; padding: 0; overflow: hidden; font-size: 0; gap: 0; }
-  #btnGoogleLogin i { font-size: 15px; }
-  .btn-launch { display: none !important; }
-  .hero { padding: 42px 0 48px; }
-  .hero + .hero { padding-top: 12px; }
-  .hero .wrap { grid-template-columns: minmax(0, 1fr); gap: 24px; }
-  .hero .wrap > div:first-child { min-width: 0; }
-  .hero h1 { max-width: 760px; }
-  .hero p.lead { margin: 14px 0 22px; }
-  .frame { border-radius: 14px; }
-  #noticies { padding: 44px 0 28px; }
-  #workspace { padding-top: 52px; }
+@media (max-width:360px){
+  .wrap{padding:0 14px}
+  .logo{font-size:15px}
+  .hero-stats b{font-size:19px}
 }
-@media (max-width: 600px) {
-  body { font-size: 15px; padding-top: 58px; }
-  .nav { height: 58px; }
-  .nav .wrap { padding-inline: 12px; }
-  .logo { font-size: 17px; letter-spacing: -.02em; }
-  .nav-actions { margin-left: auto; }
-  #themeBtn { width: 36px; height: 36px; flex: 0 0 36px; }
-  #btnGoogleLogin { width: 36px; height: 36px; flex: 0 0 36px; }
-  #userPill { max-width: 118px; padding-right: 8px; gap: 5px; }
-  #userDisplayName { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 66px; }
-  .wrap { padding-inline: 14px; }
-  .hero { padding: 30px 0 34px; }
-  .hero + .hero { padding-top: 8px; }
-  .hero .wrap { gap: 18px; }
-  .hero-badge { font-size: 9px; letter-spacing: 1.4px; gap: 7px; margin-bottom: 12px; }
-  .hero-badge::before { width: 16px; }
-  .hero h1 { font-size: clamp(29px, 8.5vw, 38px); line-height: 1.12; letter-spacing: -.04em; }
-  .hero p.lead { font-size: 14px; line-height: 1.6; margin: 12px 0 18px; }
-  .hero-actions { gap: 9px; }
-  .hero-actions .btn { width: 100%; min-height: 50px; padding: 12px 15px; font-size: 14px; }
-  .btn-radar { justify-content: center; }
-  .hero-links { margin-top: 18px; gap: 16px; flex-wrap: wrap; font-size: 12px; }
-  .frame { border-radius: 12px; }
-  .frame-bar { padding: 9px 12px; }
-  .shot { aspect-ratio: 4 / 3; }
-  #noticies { padding: 36px 0 24px; }
-  #noticies .noticies-head { margin-bottom: 24px; }
-  #noticies .noticies-badge { font-size: 9px; letter-spacing: 1.4px; line-height: 1.5; }
-  #noticies h2 { font-size: 28px; }
-  #noticies .noticies-sub { font-size: 14px; line-height: 1.6; }
-  #noticies .noti-hero { padding: 17px; margin-bottom: 18px; }
-  #noticies .noti-hero-titol { font-size: 21px; }
-  #noticies .noti-hero-resum { font-size: 14px; }
-  #noticies .noti-grid { grid-template-columns: minmax(0, 1fr); gap: 13px; }
-  .noti-card-cos, .noti-card-zona .noti-card-cos { padding: 15px; }
-  .noti-sec-titol { margin: 24px 0 12px; font-size: 12px; }
-  #workspace { padding-top: 40px; }
-  section { padding: 42px 0; }
-  .sec-head { margin-bottom: 26px; }
-  .sec-head h2 { font-size: 27px; }
-  .sec-head p { font-size: 14px; }
-  .grid-feat, .plans, .foot-grid { grid-template-columns: minmax(0, 1fr); }
-  .teams { grid-template-columns: minmax(0, 1fr); }
-  .person, .card { padding: 20px; }
-  .toggle { width: 100%; }
-  .toggle button { flex: 1; padding: 9px 10px; font-size: 12px; }
-  .video-block { aspect-ratio: 4 / 3; }
-  .video-title { bottom: 52px; left: 14px; right: 14px; }
-  .video-title h3 { font-size: 16px; }
-  .video-title p { font-size: 11px; }
-  .video-controls { gap: 5px; padding: 8px; }
-  .video-controls button { width: 32px; height: 32px; flex: 0 0 32px; }
-  .video-time { font-size: 10px; white-space: nowrap; }
-  .contact-grid { gap: 14px; }
-  .field input[type=text], .field input[type=email], .field select, .field textarea { font-size: 16px; }
-  #cookieBanner { left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); padding: 13px; font-size: 12px; }
-  .purchase-toast { padding: 25px 20px; }
-  footer { padding: 34px 0 22px; }
-  .foot-bottom { font-size: 11px; }
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+  .js [data-r],.js .hero [data-h]{opacity:1!important;transform:none!important}
 }
-@media (max-width: 360px) {
-  .logo { font-size: 15px; }
-  .nav .wrap { gap: 7px; }
-  #themeBtn, #btnGoogleLogin { width: 33px; height: 33px; flex-basis: 33px; }
-  .hero h1 { font-size: 28px; }
-}
-
 </style>
 </head>
 <body>
 
-<header class="nav">
+<div class="progres" aria-hidden="true"><span id="barraProgres"></span></div>
+
+<header class="nav" id="nav">
   <div class="wrap">
-    <a href="#" class="logo">TEMPESTES<b>.CAT</b></a>
-    <nav class="nav-links">
+    <a href="#" class="logo" aria-label="TEMPESTES.CAT, inici"><span class="dot"></span>TEMPESTES<b>.CAT</b></a>
+    <nav class="nav-links" aria-label="Seccions">
+      <a href="#eines">Eines</a>
       <a href="#noticies">Notícies</a>
-      <a href="#workspace">Funcions/models</a>
-      <a href="#equip">Equip/Qui som?</a>
+      <a href="#funcions">Funcions</a>
+      <a href="#equip">Equip</a>
       <a href="#plans">Plans</a>
       <a href="#contacte">Contacte</a>
     </nav>
     <div class="nav-actions">
-      <button class="icon-btn" id="themeBtn" aria-label="Canviar tema"><i class="fa-solid fa-sun"></i></button>
-      <button class="btn btn-ghost" id="btnGoogleLogin" onclick="loginWithGoogle()"><i class="fa-brands fa-google"></i> Iniciar sessió</button>
-      <div id="userPill" onclick="openProfile()"><div id="userAvatar">U</div><span id="userDisplayName">Usuari</span></div>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Canviar tema"><i class="fa-solid fa-sun"></i></button>
+      <button class="btn btn-ghost" id="btnGoogleLogin" type="button" onclick="loginWithGoogle()" aria-label="Iniciar sessió"><i class="fa-brands fa-google"></i> Iniciar sessió</button>
+      <div id="userPill" onclick="openProfile()" role="button" tabindex="0" aria-label="El meu compte"><div id="userAvatar">U</div><span id="userDisplayName">Usuari</span></div>
       <a href="arome-cat.html" class="btn btn-primary btn-launch">Obrir el visor</a>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Obrir el menú" aria-expanded="false" aria-controls="menuMobil"><i class="fa-solid fa-bars"></i></button>
     </div>
   </div>
 </header>
 
+<div class="menu-mobil" id="menuMobil" aria-hidden="true">
+  <a class="enllac" href="#eines">Eines <i class="fa-solid fa-arrow-right"></i></a>
+  <a class="enllac" href="#noticies">Notícies <i class="fa-solid fa-arrow-right"></i></a>
+  <a class="enllac" href="#funcions">Funcions <i class="fa-solid fa-arrow-right"></i></a>
+  <a class="enllac" href="#equip">Equip <i class="fa-solid fa-arrow-right"></i></a>
+  <a class="enllac" href="#plans">Plans <i class="fa-solid fa-arrow-right"></i></a>
+  <a class="enllac" href="#contacte">Contacte <i class="fa-solid fa-arrow-right"></i></a>
+  <a class="btn btn-primary btn-lg" href="arome-cat.html">Obrir el visor AROME <i class="fa-solid fa-arrow-right"></i></a>
+  <a class="btn btn-ghost btn-lg" href="https://radar.tempestes.cat/radar">Radar en viu</a>
+</div>
+
 <main>
-<!-- ═══════════════ HERO 1 · VISOR AROME ═══════════════ -->
+<!-- ═══════════════════════ HERO ═══════════════════════ -->
 <div class="hero">
+  <div class="hero-fons" aria-hidden="true"></div>
   <div class="wrap">
     <div>
-      <span class="hero-badge">La tempesta no avisa... un bon anàlisi sí!</span>
-      <h1>El visor meteorològic <span>d'alta resolució</span> de Catalunya</h1>
-      <p class="lead">Model AROME a 1,3 km, radar en viu, Skew-T i paràmetres de tempestes severes. Fet per a qui necessita precisió.</p>
-      <div class="hero-actions">
+      <span class="hero-badge" data-h style="--d:.05s"><span class="viu">En directe</span> La tempesta no avisa… un bon anàlisi sí!</span>
+      <h1 data-h style="--d:.15s">El visor meteorològic <span class="suau">d'alta resolució</span> <span class="grad">de Catalunya</span></h1>
+      <p class="lead" data-h style="--d:.28s">Model AROME a 1,3 km, radar en viu, sondejos Skew-T i paràmetres de tempestes severes. Fet per a qui necessita precisió.</p>
+      <div class="hero-actions" data-h style="--d:.4s">
         <a href="arome-cat.html" class="btn btn-primary btn-lg">Obrir el visor AROME <i class="fa-solid fa-arrow-right"></i></a>
-        <a href="https://radar.tempestes.cat/radar" class="btn btn-ghost btn-lg btn-radar">
-          <span class="radar-txt">
-            <b>Radar en viu</b>
-            <span>Obrir</span>
-          </span>
-        </a>
+        <a href="https://radar.tempestes.cat/radar" class="btn btn-ghost btn-lg"><i class="fa-solid fa-satellite-dish"></i> Radar en viu</a>
       </div>
-      <div class="hero-links">
-        <a href="episodis_catalunya.html"><i class="fa-solid fa-comments"></i> Fòrum d'episodis</a>
-        <a href="privacitat/preus.html"><i class="fa-solid fa-tags"></i> Plans</a>
+      <div class="hero-stats" data-h style="--d:.55s">
+        <div><b data-compta="1.3" data-decimals="1" data-sufix=" km">1,3 km</b><span>Resolució AROME</span></div>
+        <div><b data-compta="7000" data-prefix="+">+7.000</b><span>Usuaris el 2026</span></div>
+        <div><b data-compta="10">10</b><span>Famílies d'eines</span></div>
       </div>
     </div>
-    <div class="frame">
-      <div class="frame-bar"><i></i><i></i><i></i></div>
-      <div class="shot"><img src="img/hero-visor.png" alt="Visor AROME de TEMPESTES.CAT" onerror="this.replaceWith(document.createTextNode('img/hero-visor.png'))"></div>
+    <div class="hero-visual" data-h style="--d:.35s">
+      <div class="frame" id="heroFrame">
+        <div class="frame-bar"><i></i><i></i><i></i><span>tempestes.cat · Visor AROME</span></div>
+        <div class="shot"><img src="img/hero-visor.png" alt="Visor AROME de TEMPESTES.CAT amb el mapa de Catalunya" width="973" height="556" fetchpriority="high"></div>
+      </div>
+      <div class="flota f1"><span class="ic"><i class="fa-solid fa-bolt"></i></span><div>CAPE · SRH · STP<small>Paràmetres de severitat</small></div></div>
+      <div class="flota f2"><span class="ic"><i class="fa-solid fa-chart-line"></i></span><div>Skew-T<small>A qualsevol punt</small></div></div>
     </div>
   </div>
 </div>
 
-<!-- ═══════════════ HERO 2 · RADAR EN VIU ═══════════════ -->
-<div class="hero">
-  <div class="wrap">
-    <div>
-      <span class="hero-badge">Directe · Sense filtres · Actualitzat cada pocs minuts</span>
-      <h1>Radar en viu <span>d'alta resolució</span></h1>
-      <p class="lead">Connecta't amb el radar en viu de TEMPESTES.CAT, fet per a qui necessita precisió.</p>
-      <div class="hero-actions">
-        <a href="https://radar.tempestes.cat/radar" class="btn btn-primary btn-lg">Obrir radar <i class="fa-solid fa-arrow-right"></i></a>
-      </div>
-    </div>
-    <div class="frame">
-      <div class="frame-bar"><i></i><i></i><i></i></div>
-      <div class="shot"><img src="img/radar-icon.png" alt="Radar en viu de TEMPESTES.CAT" onerror="this.replaceWith(document.createTextNode('img/radar-preview.png'))"></div>
-    </div>
+<div class="fonts">
+  <div class="wrap" data-r="fade">
+    <span>Dades de</span>
+    <b>Météo-France</b>
+    <b>NOAA · GFS</b>
+    <b>ECMWF</b>
+    <span>Mapes elaborats per TEMPESTES.CAT</span>
   </div>
 </div>
 
-<!-- ═══════════ NOTÍCIES ═══════════ -->
-<section id="noticies">
+<!-- ═══════════════════════ EINES ═══════════════════════ -->
+<section id="eines">
   <div class="wrap">
-    <div class="noticies-head">
-      <span class="noticies-badge">Resum meteorològic · Catalunya · 16 dies</span>
+    <div class="sec-head" data-r>
+      <span class="etiqueta">Les eines</span>
+      <h2>Tot el que necessites per seguir una tempesta</h2>
+      <p>De la previsió a l'observació en directe: el model, el radar, els sondejos i la comunitat, en un sol lloc.</p>
+    </div>
+    <div class="bento">
+      <a class="eina gran horitzontal" href="arome-cat.html" data-r>
+        <div class="shot"><span class="xip">Previsió</span><img src="img/hero-visor.png" alt="Visor AROME" loading="lazy" decoding="async" width="973" height="556"></div>
+        <div class="eina-cos">
+          <div class="eina-icona"><i class="fa-solid fa-map"></i></div>
+          <h3>Visor AROME</h3>
+          <p>El model d'alta resolució de Météo-France a 1,3 km, hora a hora: superfície, altura, convecció i animació temporal.</p>
+          <span class="mes">Obrir el visor <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+      </a>
+      <a class="eina mitja" href="https://radar.tempestes.cat/radar" data-r style="--d:.08s">
+        <div class="shot"><span class="xip viu">En directe</span><img src="img/radar-icon.png" alt="Radar en viu sobre el Camp de Tarragona" loading="lazy" decoding="async" width="830" height="482"></div>
+        <div class="eina-cos">
+          <h3>Radar en viu</h3>
+          <p>Reflectivitat actualitzada cada pocs minuts per seguir els nuclis de tempesta en temps real.</p>
+          <span class="mes">Obrir el radar <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+      </a>
+      <a class="eina petita" href="arome-cat.html" data-r>
+        <div class="shot"><span class="xip">Sondejos</span><img src="img/feat-skewt.png" alt="Sondeig Skew-T" loading="lazy" decoding="async"></div>
+        <div class="eina-cos">
+          <h3>Sondejos Skew-T</h3>
+          <p>El perfil vertical de l'atmosfera de qualsevol punt del mapa, amb un sol clic.</p>
+          <span class="mes">Veure un sondeig <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+      </a>
+      <a class="eina petita" href="episodis_catalunya.html" data-r style="--d:.08s">
+        <div class="shot"><span class="xip">Comunitat</span><img src="imatges/tempestesview.jpg" alt="Tempesta vista des de Catalunya" loading="lazy" decoding="async"></div>
+        <div class="eina-cos">
+          <h3>Fòrum d'episodis</h3>
+          <p>Comparteix observacions, fotos i anàlisis de cada episodi amb altres aficionats.</p>
+          <span class="mes">Entrar al fòrum <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ NOTÍCIES ═══════════════════════
+     IMPORTANT: el bloc #noticiesContingut el substitueixen els workflows
+     (noticias.py, deploy-onnly.yml, gfs.yml i manifest-pngs.yml).
+     Ha de continuar sent l'últim element de .wrap, i .wrap l'últim de
+     la secció. No escriguis l'etiqueta d'obertura literal en cap
+     comentari: el workflow la confondria amb el bloc real. -->
+<section id="noticies" class="sec-alt">
+  <div class="wrap">
+    <div class="sec-head" data-r>
+      <span class="etiqueta">Resum meteorològic · Catalunya · 16 dies</span>
       <h2>Notícies del temps</h2>
-      <p class="noticies-sub">El resum de l'evolució prevista pels propers dies, amb els episodis més destacats comarca a comarca.</p>
+      <p>L'evolució prevista pels propers dies, amb els episodis més destacats comarca a comarca.</p>
     </div>
     <div id="noticiesContingut">
 
@@ -604,25 +800,29 @@ button, a { -webkit-tap-highlight-color: transparent; }
   </div>
 </section>
 
-<section id="workspace">
+<!-- ═══════════════════════ FUNCIONS ═══════════════════════ -->
+<section id="funcions">
   <div class="wrap">
-    <div class="sec-head">
-      <h2>Tot el que necessites en un sol visor</h2>
-      <p>Superfície, altura, convecció i sondejos: les eines del visor AROME, en un sol lloc.</p>
+    <div class="sec-head" data-r>
+      <span class="etiqueta">Funcions del visor</span>
+      <h2>Superfície, altura, convecció i sondejos</h2>
+      <p>Totes les capes que necessites per entendre l'atmosfera, en un sol visor.</p>
     </div>
-    <div class="grid-feat" id="featGrid"></div>
+    <div class="g5" id="featGrid"></div>
   </div>
 </section>
 
-<section id="equip">
+<!-- ═══════════════════════ EQUIP ═══════════════════════ -->
+<section id="equip" class="sec-alt">
   <div class="wrap">
-    <div class="sec-head">
-      <h2>L'equip</h2>
-      <p>Un projecte fet per apassionats de la meteorologia!</p>
+    <div class="sec-head" data-r>
+      <span class="etiqueta">Qui som</span>
+      <h2>Un projecte fet per apassionats de la meteorologia</h2>
+      <p>Seguim les tempestes de Catalunya des de la pantalla i des del terreny.</p>
     </div>
-    <div class="teams">
-      <div class="person">
-        <div class="avatar"><img src="img/simo-garcia.jpg" alt="" onerror="this.replaceWith(document.createTextNode('TC'))"></div>
+    <div class="equip">
+      <div class="persona" data-r>
+        <div class="avatar"><img src="img/simo-garcia.jpg" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('TC'))"></div>
         <h3>Tempestes.cat</h3><small>Fundador i desenvolupador</small>
         <p>Fascinat per la meteorologia des dels 6 anys. Des del 2022 estudia l'atmosfera cada dia i construeix el portal.</p>
         <div class="links">
@@ -630,8 +830,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
           <a href="https://www.instagram.com/tempestes.cat/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
         </div>
       </div>
-      <div class="person">
-        <div class="avatar"><img src="img/meteofelix.jpg" alt="" onerror="this.replaceWith(document.createTextNode('MF'))"></div>
+      <div class="persona" data-r style="--d:.08s">
+        <div class="avatar"><img src="img/meteofelix.jpg" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('MF'))"></div>
         <h3>Meteo.Felix</h3><small>Col·laborador i divulgador</small>
         <p>Fundador de MeteoVigilància, l'aplicació per situar i compartir avisos de fenòmens severs arreu de Catalunya.</p>
         <div class="links">
@@ -640,8 +840,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
           <a href="https://www.instagram.com/meteo.felix" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
         </div>
       </div>
-      <div class="person">
-        <div class="avatar"><img src="img/lameteocat.jpg" alt="" onerror="this.replaceWith(document.createTextNode('LC'))"></div>
+      <div class="persona" data-r style="--d:.16s">
+        <div class="avatar"><img src="img/lameteocat.jpg" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('LC'))"></div>
         <h3>Lameteo.cat</h3><small>Apassionat i desenvolupador</small>
         <p>Especialitzat en visualització de dades meteorològiques: visors interactius per a web, mòbil i ordinador.</p>
         <div class="links">
@@ -652,15 +852,13 @@ button, a { -webkit-tap-highlight-color: transparent; }
       </div>
     </div>
 
-    <div class="video-block" id="videoBlock">
-      <video id="videoQuiSom" preload="metadata" playsinline poster="img/quisom-poster.jpg">
+    <div class="video-block" id="videoBlock" data-r="zoom">
+      <video id="videoQuiSom" preload="none" playsinline poster="img/quisom-poster.jpg">
         <source src="articles/quisom.mp4" type="video/mp4">
       </video>
       <div class="video-badge">Els millors moments</div>
       <div class="video-overlay" id="videoOverlay">
-        <button type="button" class="video-play" id="videoPlayBtn" aria-label="Reproduir vídeo">
-          <i class="fa-solid fa-play"></i>
-        </button>
+        <button type="button" class="video-play" id="videoPlayBtn" aria-label="Reproduir vídeo"><i class="fa-solid fa-play"></i></button>
         <div class="video-title">
           <h3>Caçant fenòmens a Catalunya</h3>
           <p>Els millors moments dels nostres seguiments: tempestes severes, calamarsa, llamps i estructures espectaculars.</p>
@@ -669,9 +867,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
       <div class="video-controls" id="videoControls">
         <button type="button" id="vPlay" aria-label="Play/Pausa"><i class="fa-solid fa-play"></i></button>
         <button type="button" id="vMute" aria-label="So"><i class="fa-solid fa-volume-high"></i></button>
-        <div class="video-progress" id="vProgress">
-          <div class="video-progress-bar" id="vProgressBar"></div>
-        </div>
+        <div class="video-progress" id="vProgress"><div class="video-progress-bar" id="vProgressBar"></div></div>
         <span class="video-time" id="vTime">0:00 / 0:00</span>
         <button type="button" id="vFullscreen" aria-label="Pantalla completa"><i class="fa-solid fa-expand"></i></button>
       </div>
@@ -679,30 +875,46 @@ button, a { -webkit-tap-highlight-color: transparent; }
   </div>
 </section>
 
-<section id="plans" class="sec-alt">
+<!-- ═══════════════════════ PLANS ═══════════════════════ -->
+<section id="plans">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head" data-r>
+      <span class="etiqueta">Plans</span>
       <h2>Tria el teu pla</h2>
-      <p>Desbloqueja totes les eines del visor AROME. Cancel·la quan vulguis.</p>
+      <p>El pla Gratuït ja et dona les eines essencials. Per a més, tria el passi de temporada, mensual o anual.</p>
     </div>
-    <div class="toggle" role="group" aria-label="Facturació">
-      <button id="bMonth" onclick="setBilling('m')">Mensual</button>
-      <button id="bYear" class="on" onclick="setBilling('y')">Anual · estalvia fins al 17%</button>
+    <div class="avis-plans" data-r>
+      <i class="fa-regular fa-bell"></i>
+      <span><b>Els plans de pagament encara no estan disponibles.</b> Clica el que t'interessa i t'avisarem per correu i amb una notificació a la web quan s'activi.</span>
+    </div>
+    <div class="toggle" role="group" aria-label="Facturació" data-r>
+      <button id="bSeason" type="button" class="on" onclick="setBilling('t')"><i class="fa-solid fa-bolt"></i> Temporada <span class="toggle-tag" id="bSeasonTag"></span></button>
+      <button id="bMonth" type="button" onclick="setBilling('m')">Mensual</button>
+      <button id="bYear" type="button" onclick="setBilling('y')">Anual <span class="toggle-tag">-17%</span></button>
+    </div>
+    <div class="temporada-info" id="temporadaInfo" data-r>
+      <div class="ti-ico"><i class="fa-solid fa-cloud-bolt"></i></div>
+      <div>
+        <b id="tiTitol">Temporada de tempestes</b>
+        <p>Paga per seguir les tempestes de la temporada a Catalunya. Un sol pagament, sense subscripció ni renovacions. <span id="tiDetall"></span></p>
+      </div>
     </div>
     <div class="plans" id="plansGrid"></div>
   </div>
 </section>
 
-<section id="contacte">
+<!-- ═══════════════════════ CONTACTE ═══════════════════════ -->
+<section id="contacte" class="sec-alt">
   <div class="wrap">
-    <div class="sec-head">
-      <h2>Contacte</h2>
-      <p>Tens alguna pregunta o suggeriment? Escriu-nos.</p>
+    <div class="sec-head" data-r>
+      <span class="etiqueta">Contacte</span>
+      <h2>Parlem?</h2>
+      <p>Tens alguna pregunta, un suggeriment o una proposta de col·laboració? Escriu-nos.</p>
     </div>
     <div class="contact-grid">
-      <div class="card">
+      <div class="card" data-r="left">
         <h3>Envia'ns un missatge</h3>
-        <p class="sub">S'obre el teu client de correu amb tot ja preparat. Només caldrà que premis "Enviar".</p>
+        <p class="sub">S'obre Gmail amb tot ja preparat. Només caldrà que premis "Enviar".</p>
         <form id="contactForm" onsubmit="obrirCorreuContacte(event)">
           <div class="field">
             <label for="contactTema">Sobre què vols parlar?</label>
@@ -718,11 +930,11 @@ button, a { -webkit-tap-highlight-color: transparent; }
           </div>
           <div class="field">
             <label for="contactName">El teu nom</label>
-            <input type="text" id="contactName" placeholder="Com et dius?" required maxlength="80">
+            <input type="text" id="contactName" placeholder="Com et dius?" required maxlength="80" autocomplete="name">
           </div>
           <div class="field">
             <label for="contactEmail">Correu electrònic</label>
-            <input type="email" id="contactEmail" placeholder="exemple@correu.com" required maxlength="120">
+            <input type="email" id="contactEmail" placeholder="exemple@correu.com" required maxlength="120" autocomplete="email">
           </div>
           <div class="field">
             <label for="contactMessage">Missatge</label>
@@ -732,25 +944,33 @@ button, a { -webkit-tap-highlight-color: transparent; }
             <input type="checkbox" id="contactPrivacy" required>
             <label for="contactPrivacy">He llegit i accepto la <a href="privacitat/privacitat.html" target="_blank" rel="noopener">Política de Privacitat</a>. Les meves dades seran tractades per respondre a la meva consulta.</label>
           </div>
-          <button type="submit" class="btn btn-primary btn-lg" style="width:100%">
-            <i class="fa-solid fa-envelope"></i> Obrir Gmail amb el missatge
-          </button>
+          <button type="submit" class="btn btn-primary btn-lg" style="width:100%"><i class="fa-solid fa-envelope"></i> Obrir Gmail amb el missatge</button>
         </form>
         <div id="contactFeedback"></div>
-
-        <div class="previsualitzacio" id="contactPrev">
+        <div class="previsualitzacio">
           <div class="titol"><i class="fa-solid fa-eye"></i> Això és el que s'enviarà:</div>
-          <div class="linia"><span class="etiqueta">A:</span><strong>tempestescat@gmail.com</strong></div>
-          <div class="linia"><span class="etiqueta">Assumpte:</span><strong id="contactPrevAssumpte">[Consulta general] Nou missatge de contacte</strong></div>
+          <div class="linia"><span class="etiq">A:</span><strong>tempestescat@gmail.com</strong></div>
+          <div class="linia"><span class="etiq">Assumpte:</span><strong id="contactPrevAssumpte">[Consulta general] Nou missatge de contacte</strong></div>
         </div>
       </div>
-
       <div class="side-stack">
-        <div class="card" style="padding:20px">
-          <a class="contact-item" href="mailto:tempestescat@gmail.com" style="margin-bottom:10px"><i class="fa-regular fa-envelope"></i><div><b>Gmail</b><span>tempestescat@gmail.com</span></div></a>
-          <a class="contact-item" href="https://x.com/tempestes_cat" target="_blank" rel="noopener" style="margin-bottom:10px"><i class="fa-brands fa-x-twitter"></i><div><b>X</b><span>@tempestes_cat</span></div></a>
-          <a class="contact-item" href="https://www.instagram.com/tempestes.cat/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i><div><b>Instagram</b><span>@tempestes.cat</span></div></a>
-        </div>
+        <a class="contact-item" href="mailto:tempestescat@gmail.com" data-r="right"><i class="fa-regular fa-envelope"></i><div><b>Correu</b><span>tempestescat@gmail.com</span></div></a>
+        <a class="contact-item" href="https://x.com/tempestes_cat" target="_blank" rel="noopener" data-r="right" style="--d:.08s"><i class="fa-brands fa-x-twitter"></i><div><b>X</b><span>@tempestes_cat</span></div></a>
+        <a class="contact-item" href="https://www.instagram.com/tempestes.cat/" target="_blank" rel="noopener" data-r="right" style="--d:.16s"><i class="fa-brands fa-instagram"></i><div><b>Instagram</b><span>@tempestes.cat</span></div></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ CTA FINAL ═══════════════════════ -->
+<section class="cta-final">
+  <div class="wrap">
+    <div class="cta-caixa" data-r="zoom">
+      <h2>La propera tempesta, segueix-la amb precisió</h2>
+      <p>Obre el visor AROME o el radar en viu i anticipa't a l'episodi.</p>
+      <div class="hero-actions">
+        <a href="arome-cat.html" class="btn btn-primary btn-lg">Obrir el visor AROME <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="https://radar.tempestes.cat/radar" class="btn btn-ghost btn-lg"><i class="fa-solid fa-satellite-dish"></i> Radar en viu</a>
       </div>
     </div>
   </div>
@@ -760,19 +980,17 @@ button, a { -webkit-tap-highlight-color: transparent; }
 <footer>
   <div class="wrap">
     <div class="foot-grid">
-      <div><h4>TEMPESTES.CAT</h4><a href="#noticies">Notícies</a><a href="#workspace">Funcions</a><a href="#plans">Plans</a><a href="#equip">Equip</a><a href="#contacte">Contacte</a></div>
-      <div><h4>Eines</h4><a href="arome-cat.html">Visor AROME</a><a href="https://radar.tempestes.cat/radar">Radar en viu</a><a href="episodis_catalunya.html">Fòrum d'episodis</a></div>
-      <div><h4>Segueix-nos</h4><a href="https://x.com/tempestes_cat" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/tempestes.cat/" target="_blank" rel="noopener">Instagram</a><a href="mailto:tempestescat@gmail.com">Gmail</a></div>
-      <div>
-        <h4>Legal</h4>
-        <a href="privacitat/privacitat.html">Privacitat</a>
-        <a href="privacitat/termes.html">Termes i condicions</a>
-        <a href="privacitat/negoci.html">Avís de negoci</a>
-        <a href="privacitat/preus.html">Preus i facturació</a>
+      <div class="marca">
+        <a href="#" class="logo"><span class="dot"></span>TEMPESTES<b>.CAT</b></a>
+        <p>Visualització meteorològica d'alta resolució per seguir les tempestes de Catalunya.</p>
       </div>
+      <div><h4>Web</h4><a href="#eines">Eines</a><a href="#noticies">Notícies</a><a href="#funcions">Funcions</a><a href="#plans">Plans</a><a href="#contacte">Contacte</a></div>
+      <div><h4>Eines</h4><a href="arome-cat.html">Visor AROME</a><a href="https://radar.tempestes.cat/radar">Radar en viu</a><a href="episodis_catalunya.html">Fòrum d'episodis</a></div>
+      <div><h4>Segueix-nos</h4><a href="https://x.com/tempestes_cat" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/tempestes.cat/" target="_blank" rel="noopener">Instagram</a><a href="mailto:tempestescat@gmail.com">Correu</a></div>
+      <div><h4>Legal</h4><a href="privacitat/privacitat.html">Privacitat</a><a href="privacitat/termes.html">Termes i condicions</a><a href="privacitat/negoci.html">Avís de negoci</a><a href="privacitat/preus.html">Preus i facturació</a></div>
     </div>
     <div class="foot-bottom">
-      <span>Dades de Meteo-France, NOAA i ECMWF. Mapes elaborats per TEMPESTES.CAT.</span>
+      <span>Dades de Météo-France, NOAA i ECMWF. Mapes elaborats per TEMPESTES.CAT.</span>
       <span>© <span id="yr"></span> TEMPESTES.CAT</span>
     </div>
   </div>
@@ -780,21 +998,11 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 <div id="cookieBanner">
   <span><i class="fa-solid fa-cookie-bite" style="margin-right:8px;color:var(--muted)"></i>Utilitzem cookies per analitzar el trànsit i mostrar anuncis.</span>
-  <button class="btn btn-ghost" onclick="setCookies('rejected')">Rebutjar</button>
-  <button class="btn btn-primary" onclick="setCookies('accepted')">Acceptar</button>
+  <button class="btn btn-ghost" type="button" onclick="setCookies('rejected')">Rebutjar</button>
+  <button class="btn btn-primary" type="button" onclick="setCookies('accepted')">Acceptar</button>
 </div>
 
-<div id="purchaseToast" class="purchase-toast" role="alert">
-  <div class="pt-icon"><i class="fa-solid fa-check"></i></div>
-  <h3>Pla activat!</h3>
-  <p>La teva subscripció s'ha activat correctament.</p>
-  <p>Ara ja tens accés a totes les funcions del teu pla.</p>
-  <span class="pt-plan" id="purchaseToastPlan">Entusiasta</span>
-  <button class="pt-close" onclick="document.getElementById('purchaseToast').classList.remove('visible')">Continuar</button>
-</div>
-
-<script src="https://js.pusher.com/8.2.0/pusher.min.js"></script>
-
+<!-- ═══════════════════════ FIREBASE (sessió) ═══════════════════════ -->
 <script type="module">
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
 import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
@@ -816,54 +1024,51 @@ onAuthStateChanged(auth, u => {
   const btn = document.getElementById('btnGoogleLogin');
   const av = document.getElementById('userAvatar');
   const nm = document.getElementById('userDisplayName');
-
   if (!u) {
     pill.style.display = 'none';
     btn.style.display = '';
     window.dispatchEvent(new CustomEvent('tc:logout'));
     return;
   }
-
   pill.style.display = 'flex';
   btn.style.display = 'none';
-
   const nom = (u.displayName || '').trim() || (u.email ? u.email.split('@')[0] : 'Usuari');
   nm.textContent = nom;
-
   const inicial = nom[0].toUpperCase();
+  av.textContent = inicial;
   if (u.photoURL) {
-    av.innerHTML = '';
     const img = document.createElement('img');
-    img.src = u.photoURL;
     img.alt = '';
     img.referrerPolicy = 'no-referrer';
-    img.onerror = () => { av.innerHTML = ''; av.textContent = inicial; };
     img.onload = () => { av.innerHTML = ''; av.appendChild(img); };
-    av.textContent = inicial;
-  } else {
-    av.textContent = inicial;
+    img.src = u.photoURL;
   }
-
   window.dispatchEvent(new CustomEvent('tc:login', { detail: u }));
 });
 </script>
 
+<script src="js/temporada.js"></script>
+<script src="js/llista-espera.js"></script>
+
 <script>
-/* ===== TEMA ===== */
-(function(){
+/* ═══════════════════════ TEMA ═══════════════════════ */
+(function () {
   const root = document.documentElement, btn = document.getElementById('themeBtn');
+  const meta = document.querySelector('meta[name="theme-color"]');
   const apply = t => {
     root.dataset.theme = t;
     btn.innerHTML = t === 'dark' ? '<i class="fa-solid fa-sun"></i>' : '<i class="fa-solid fa-moon"></i>';
+    if (meta) meta.content = t === 'dark' ? '#0a0a0b' : '#ffffff';
   };
-  apply('dark');
+  apply(root.dataset.theme === 'light' ? 'light' : 'dark');
   btn.onclick = () => {
     const t = root.dataset.theme === 'dark' ? 'light' : 'dark';
     apply(t);
+    try { localStorage.setItem('tc_tema', t); } catch (e) {}
   };
 })();
 
-/* ===== FUNCIONS ===== */
+/* ═══════════════════════ FUNCIONS ═══════════════════════ */
 const FEATURES = [
   { cat:'Superfície', ico:'fa-temperature-half', t:'Temperatura i humitat', d:'Temperatura a 2 m, sensació tèrmica, punt de rosada, màximes i mínimes.', img:'feat-temperatura.png' },
   { cat:'Superfície', ico:'fa-wind', t:'Vent i ratxes', d:'Vent a 10 m amb línies de corrent i ratxes màximes.', img:'feat-vent.png' },
@@ -876,95 +1081,115 @@ const FEATURES = [
   { cat:'Sondeig', ico:'fa-chart-line', t:'Skew-T', d:'Sondeig vertical de qualsevol punt del mapa, amb un clic.', img:'feat-skewt.png' },
   { cat:'Altura', ico:'fa-layer-group', t:'Nivells de pressió', d:'Temperatura, humitat i vent de 1000 a 200 hPa, hora a hora.', img:'feat-nivells.png' },
 ];
-document.getElementById('featGrid').innerHTML = FEATURES.map(f => `
-  <div class="feat">
-    <div class="imgbox">
-      <div class="shot"><img src="img/${f.img}" alt="${f.t}" loading="lazy" onerror="this.replaceWith(document.createTextNode('img/${f.img}'))"></div>
-      <span class="cat">${f.cat}</span>
-    </div>
+document.getElementById('featGrid').innerHTML = FEATURES.map((f, i) => `
+  <article class="feat" data-r style="--d:${(i % 3) * 0.08}s">
+    <div class="shot"><img src="img/${f.img}" alt="${f.t}" loading="lazy" decoding="async"><span class="cat">${f.cat}</span></div>
     <div class="feat-body">
       <h3><i class="fa-solid ${f.ico}"></i>${f.t}</h3>
       <p>${f.d}</p>
     </div>
-  </div>`).join('');
+  </article>`).join('');
 
-/* ===== PLANS ===== */
+/* ═══════════════════════ PLANS (pagaments desactivats → llista d'espera) ═══════════════════════ */
 const PLANS = [
-  { n:'Gratuït', m:0, y:0, s:'Per començar', pop:false, cta:'Pla actual',
-    url:null,
+  { id:'gratuit', n:'Gratuït', m:0, y:0, s:'Per començar', pop:false, cta:'El teu pla actual',
     f:[['Totes les hores del model',1],['Variables de superfície',1],['CAPE, CIN i isoterma 0 °C',1],['Animació temporal',1],['Isolínies i vent',1],['Radar bàsic',1],['Skew-T i variables avançades',0],['Nivells de pressió',0]] },
-  { n:'Entusiasta', m:3.99, y:39.90, s:'Per a aficionats', pop:false, cta:'Subscriure\'m',
-    url:'privacitat/preus.html',
+  { id:'entusiasta', n:'Entusiasta', m:3.99, y:39.90, s:'Per a aficionats', pop:false, cta:'Avisa\'m',
     f:[['Tot el del pla Gratuït',1],['Skew-T complet',1],['Variables avançades de convecció',1],['Barbes de vent',1],['Radar ampliat (3 h)',1],['Animació sense límits',1]] },
-  { n:'Professional', m:8.99, y:89.99, s:'Per a meteoròlegs i caçadors', pop:true, cta:'Subscriure\'m',
-    url:'privacitat/preus.html',
+  { id:'professional', n:'Professional', m:8.99, y:89.99, s:'Per a meteoròlegs i caçadors', pop:true, cta:'Avisa\'m',
     f:[['Tot el del pla Entusiasta',1],['Nivells de pressió (1000–200 hPa)',1],['Shear, SRH, DCAPE, LCL, LFC, LI',1],['Índexs compostos: EHI, SCP, STP',1],['Storm motion',1],['Radar 24 h complet',1]] },
-  { n:'Equips', m:null, y:null, s:'Per a organitzacions', pop:false, cta:'Contactar',
-    url:'privacitat/preus.html',
+  { id:'equips', n:'Equips', m:null, y:null, s:'Per a organitzacions', pop:false, cta:'M\'interessa',
     f:[['Tot el del pla Professional',1],['Fins a 10 comptes d\'usuari',1],['Accés a l\'API de dades',1],['Suport prioritari',1],['Personalització de capes',1],['Facturació a nom d\'empresa',1]] },
 ];
-let billing = 'y'; // Coherent amb el botó Anual seleccionat inicialment.
+let billing = 't'; // Temporada és l'opció per defecte
+let primerRender = true;
 
-function renderPlans(){
-  document.getElementById('plansGrid').innerHTML = PLANS.map(p => {
-    const price = p.m === null ? 'Personalitzat' : (p.m === 0 ? '0 €' : (billing === 'y' ? p.y : p.m).toFixed(2).replace('.', ',') + ' €');
-    const per = (p.m && p.m > 0) ? `<small> /${billing === 'y' ? 'any' : 'mes'}</small>` : '';
-    const desactivat = p.m === 0 || !p.url;
+function renderPlans() {
+  document.getElementById('plansGrid').innerHTML = PLANS.map((p, i) => {
+    const T = window.TC_TEMPORADA;
+    let price, per = '', sub = p.s;
+    if (p.m === null) price = 'A mida';
+    else if (p.m === 0) price = '0 €';
+    else if (billing === 't' && T && T.PREUS[p.id]) {
+      const e = T.estat(), pr = T.PREUS[p.id];
+      price = T.formatPreu(e.reserva ? pr.reserva : pr.normal) + (e.reserva ? `<span class="abans">${T.formatPreu(pr.normal)}</span>` : '');
+      per = '<small class="per-temp">per a tota la temporada</small>';
+      sub = e.reserva ? `Reserva anticipada <span class="estalvi-tag">-${T.descompte(p.id)}%</span>` : 'Temporada ' + e.any + ' en curs';
+    } else {
+      price = (billing === 'y' ? p.y : p.m).toFixed(2).replace('.', ',') + ' €';
+      per = `<small> /${billing === 'y' ? 'any' : 'mes'}</small>`;
+    }
+    const gratuit = p.m === 0;
     const tag = p.pop ? '<span class="pop-tag">Recomanat</span>' : '';
-    const btnClass = p.pop ? 'btn-primary' : 'btn-ghost';
-    const btnAttrs = desactivat ? 'disabled' : `onclick="window.location.href='${p.url}'"`;
-    return `<div class="plan${p.pop ? ' pop' : ''}">
+    const aviat = gratuit ? '' : '<span class="aviat-tag">Properament</span>';
+    const btn = gratuit
+      ? `<button class="btn btn-ghost" type="button" disabled>${p.cta}</button>`
+      : `<button class="btn ${p.pop ? 'btn-primary' : 'btn-ghost'}" type="button" data-pla="${p.id}"><i class="fa-regular fa-bell"></i> ${p.cta}</button>`;
+    const anim = primerRender ? ` data-r style="--d:${i * 0.07}s"` : '';
+    return `<div class="plan${p.pop ? ' pop' : ''}"${anim}>
       ${tag}
-      <h3>${p.n}</h3>
+      <div class="plan-cap"><h3>${p.n}</h3>${aviat}</div>
       <div class="price">${price}${per}</div>
-      <div class="sub">${p.s}</div>
+      <div class="sub">${sub}</div>
       <ul>${p.f.map(x => `<li class="${x[1] === 0 ? 'no' : ''}"><i class="fa-solid ${x[1] === 0 ? 'fa-minus' : 'fa-circle-check'}"></i>${x[0]}</li>`).join('')}</ul>
-      <button class="btn ${btnClass}" ${btnAttrs}>${p.cta}</button>
+      ${btn}
     </div>`;
   }).join('');
+  if (primerRender && window.tcRevelar) window.tcRevelar(document.getElementById('plansGrid'));
+  primerRender = false;
 }
-function setBilling(b){
+function pintarTemporada() {
+  const T = window.TC_TEMPORADA;
+  const caixa = document.getElementById('temporadaInfo');
+  if (!T || !caixa) return;
+  const e = T.estat(), tx = T.textos();
+  document.getElementById('tiTitol').textContent = tx.titol + ' · ' + "de l'1 d'abril al 30 de novembre";
+  document.getElementById('tiDetall').textContent = e.reserva
+    ? "Si el reserves abans de l'1 d'abril, tens un " + T.descompte('entusiasta') + '% de descompte. Un cop comenci la temporada, s\'aplica el preu normal.'
+    : 'La temporada ja ha començat: el passi és vàlid fins al 30 de novembre de ' + e.any + '.';
+  document.getElementById('bSeasonTag').textContent = e.reserva ? '-' + T.descompte('entusiasta') + '%' : '';
+  caixa.hidden = billing !== 't';
+}
+function setBilling(b) {
   billing = b;
+  document.getElementById('bSeason').classList.toggle('on', b === 't');
   document.getElementById('bMonth').classList.toggle('on', b === 'm');
   document.getElementById('bYear').classList.toggle('on', b === 'y');
+  pintarTemporada();
   renderPlans();
 }
-// Estat inicial coherent: facturació anual seleccionada i preus anuals visibles.
-document.getElementById('bMonth').classList.toggle('on', billing === 'm');
-document.getElementById('bYear').classList.toggle('on', billing === 'y');
+document.getElementById('plansGrid').addEventListener('click', e => {
+  const b = e.target.closest('button[data-pla]');
+  if (!b || !window.obrirLlistaEspera) return;
+  window.obrirLlistaEspera({ pla: b.dataset.pla, cicle: billing === 't' ? 'temporada' : (billing === 'y' ? 'anual' : 'mensual') });
+});
+pintarTemporada();
 renderPlans();
 
-/* ===== COOKIES ===== */
-function checkCookies(){
-  let c = null; try { c = localStorage.getItem('cookieConsent'); } catch(e){}
+/* ═══════════════════════ COOKIES ═══════════════════════ */
+function checkCookies() {
+  let c = null; try { c = localStorage.getItem('cookieConsent'); } catch (e) {}
   gtag('consent', 'update', { analytics_storage: c === 'accepted' ? 'granted' : 'denied' });
   document.getElementById('cookieBanner').classList.toggle('on', !c);
 }
-function setCookies(v){ try { localStorage.setItem('cookieConsent', v); } catch(e){} checkCookies(); }
+function setCookies(v) { try { localStorage.setItem('cookieConsent', v); } catch (e) {} checkCookies(); }
 checkCookies();
 document.getElementById('yr').textContent = new Date().getFullYear();
 
-/* ===== CONTACTE ===== */
+/* ═══════════════════════ CONTACTE ═══════════════════════ */
 (function () {
   const EMAIL_DESTI = 'tempestescat@gmail.com';
-  function $(s) { return document.querySelector(s); }
+  const $ = s => document.querySelector(s);
   function showFeedback(msg, ok) {
     const f = $('#contactFeedback');
-    if (!f) return;
     f.style.display = 'block';
     f.textContent = msg;
     f.style.color = ok ? '#22c55e' : '#ef4444';
   }
   function actualitzarPrev() {
-    const tema = $('#contactTema') ? $('#contactTema').value : 'Consulta general';
-    const el = $('#contactPrevAssumpte');
-    if (el) el.textContent = '[' + tema + '] Nou missatge de contacte';
+    $('#contactPrevAssumpte').textContent = '[' + ($('#contactTema').value || 'Consulta general') + '] Nou missatge de contacte';
   }
-  const selTema = $('#contactTema');
-  if (selTema) {
-    selTema.addEventListener('input', actualitzarPrev);
-    selTema.addEventListener('change', actualitzarPrev);
-  }
+  $('#contactTema').addEventListener('change', actualitzarPrev);
   window.obrirCorreuContacte = function (e) {
     e.preventDefault();
     const tema = $('#contactTema').value || 'Consulta general';
@@ -976,238 +1201,192 @@ document.getElementById('yr').textContent = new Date().getFullYear();
     if (missatge.length < 10) { showFeedback('El missatge és massa curt (mínim 10 caràcters).', false); $('#contactMessage').focus(); return; }
     if (!$('#contactPrivacy').checked) { showFeedback('Has d\'acceptar la política de privacitat.', false); return; }
     const assumpte = '[' + tema + '] Nou missatge de contacte';
-    const cos = [
-      'Hola equip de Tempestes.cat,',
-      '',
-      missatge,
-      '',
-      '---',
-      'Nom: ' + nom,
-      'Correu de contacte: ' + email,
-      'Tema: ' + tema,
-      '',
-      'Enviat des de la pàgina principal de tempestes.cat'
-    ].join('\n');
-    const urlGmail = 'https://mail.google.com/mail/?view=cm&fs=1'
-      + '&to=' + encodeURIComponent(EMAIL_DESTI)
-      + '&su=' + encodeURIComponent(assumpte)
-      + '&body=' + encodeURIComponent(cos);
-    window.open(urlGmail, '_blank', 'noopener,noreferrer');
+    const cos = ['Hola equip de Tempestes.cat,', '', missatge, '', '---', 'Nom: ' + nom, 'Correu de contacte: ' + email, 'Tema: ' + tema, '', 'Enviat des de la pàgina principal de tempestes.cat'].join('\n');
+    const url = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(EMAIL_DESTI) + '&su=' + encodeURIComponent(assumpte) + '&body=' + encodeURIComponent(cos);
+    window.open(url, '_blank', 'noopener,noreferrer');
     showFeedback('✓ Gmail obert amb el missatge preparat. Només cal enviar-lo.', true);
-    setTimeout(() => {
-      if (confirm('Vols buidar el formulari? (ja has obert Gmail)')) {
-        $('#contactForm').reset();
-        actualitzarPrev();
-      }
-    }, 1500);
   };
   actualitzarPrev();
 })();
 
-/* ===== VÍDEO ===== */
-(function(){
+/* ═══════════════════════ VÍDEO ═══════════════════════ */
+(function () {
   const block = document.getElementById('videoBlock');
   const video = document.getElementById('videoQuiSom');
   const overlay = document.getElementById('videoOverlay');
-  const bigPlay = document.getElementById('videoPlayBtn');
   const vPlay = document.getElementById('vPlay');
   const vMute = document.getElementById('vMute');
-  const vFullscreen = document.getElementById('vFullscreen');
   const vProgress = document.getElementById('vProgress');
   const vBar = document.getElementById('vProgressBar');
   const vTime = document.getElementById('vTime');
   if (!block || !video) return;
-
-  let amagat = false;
-
-  function formatTemps(s) {
-    if (!isFinite(s) || s < 0) s = 0;
-    const m = Math.floor(s / 60);
-    const seg = Math.floor(s % 60);
-    return m + ':' + (seg < 10 ? '0' : '') + seg;
-  }
-  function actualitzarTemps() {
-    vTime.textContent = formatTemps(video.currentTime) + ' / ' + formatTemps(video.duration);
-    const pct = video.duration ? (video.currentTime / video.duration) * 100 : 0;
-    vBar.style.width = pct + '%';
-  }
-  function amagarOverlay() { if (amagat) return; overlay.classList.add('hidden'); amagat = true; }
-  function mostrarOverlay() { overlay.classList.remove('hidden'); amagat = false; }
-  function play() {
-    video.play().catch(()=>{});
-    block.classList.add('playing');
-    amagarOverlay();
-    vPlay.innerHTML = '<i class="fa-solid fa-pause"></i>';
-  }
-  function pause() {
-    video.pause();
-    vPlay.innerHTML = '<i class="fa-solid fa-play"></i>';
-  }
-
-  bigPlay.addEventListener('click', e => { e.stopPropagation(); play(); });
-  block.addEventListener('click', e => {
-    if (e.target.closest('.video-controls')) return;
-    if (video.paused) play(); else pause();
-  });
-  vPlay.addEventListener('click', e => { e.stopPropagation(); if (video.paused) play(); else pause(); });
+  const fmt = s => { if (!isFinite(s) || s < 0) s = 0; const m = Math.floor(s / 60), x = Math.floor(s % 60); return m + ':' + (x < 10 ? '0' : '') + x; };
+  const temps = () => {
+    vTime.textContent = fmt(video.currentTime) + ' / ' + fmt(video.duration);
+    vBar.style.width = (video.duration ? video.currentTime / video.duration * 100 : 0) + '%';
+  };
+  const play = () => { video.play().catch(() => {}); };
+  const pause = () => video.pause();
+  document.getElementById('videoPlayBtn').addEventListener('click', e => { e.stopPropagation(); play(); });
+  block.addEventListener('click', e => { if (e.target.closest('.video-controls')) return; video.paused ? play() : pause(); });
+  vPlay.addEventListener('click', e => { e.stopPropagation(); video.paused ? play() : pause(); });
   vMute.addEventListener('click', e => {
     e.stopPropagation();
     video.muted = !video.muted;
-    vMute.innerHTML = video.muted
-      ? '<i class="fa-solid fa-volume-xmark"></i>'
-      : '<i class="fa-solid fa-volume-high"></i>';
+    vMute.innerHTML = video.muted ? '<i class="fa-solid fa-volume-xmark"></i>' : '<i class="fa-solid fa-volume-high"></i>';
   });
-  vFullscreen.addEventListener('click', e => {
+  document.getElementById('vFullscreen').addEventListener('click', e => {
     e.stopPropagation();
-    if (!document.fullscreenElement) {
-      const request = block.requestFullscreen || block.webkitRequestFullscreen || block.msRequestFullscreen;
-      if (request) request.call(block);
-    } else {
-      const exit = document.exitFullscreen || document.webkitExitFullscreen || document.msExitFullscreen;
-      if (exit) exit.call(document);
-    }
+    if (!document.fullscreenElement) { const r = block.requestFullscreen || block.webkitRequestFullscreen; if (r) r.call(block); }
+    else { const x = document.exitFullscreen || document.webkitExitFullscreen; if (x) x.call(document); }
   });
-  vProgress.addEventListener('click', e => {
-    e.stopPropagation();
-    const rect = vProgress.getBoundingClientRect();
-    const pct = Math.max(0, Math.min(1, (e.clientX - rect.left) / Math.max(1, rect.width)));
-    if (video.duration && Number.isFinite(video.duration)) video.currentTime = pct * video.duration;
-  });
-  vProgress.addEventListener('touchstart', e => {
-    e.stopPropagation();
-    const touch = e.touches[0];
-    if (!touch || !video.duration) return;
-    const rect = vProgress.getBoundingClientRect();
-    const pct = Math.max(0, Math.min(1, (touch.clientX - rect.left) / Math.max(1, rect.width)));
-    video.currentTime = pct * video.duration;
-  }, { passive: true });
-
-  video.addEventListener('timeupdate', actualitzarTemps);
-  video.addEventListener('loadedmetadata', actualitzarTemps);
-  video.addEventListener('play', () => { block.classList.add('playing'); vPlay.innerHTML = '<i class="fa-solid fa-pause"></i>'; amagarOverlay(); });
+  const saltar = x => {
+    const r = vProgress.getBoundingClientRect();
+    const pct = Math.max(0, Math.min(1, (x - r.left) / Math.max(1, r.width)));
+    if (video.duration && isFinite(video.duration)) video.currentTime = pct * video.duration;
+  };
+  vProgress.addEventListener('click', e => { e.stopPropagation(); saltar(e.clientX); });
+  vProgress.addEventListener('touchstart', e => { e.stopPropagation(); if (e.touches[0]) saltar(e.touches[0].clientX); }, { passive: true });
+  video.addEventListener('timeupdate', temps);
+  video.addEventListener('loadedmetadata', temps);
+  video.addEventListener('play', () => { block.classList.add('playing'); overlay.classList.add('hidden'); vPlay.innerHTML = '<i class="fa-solid fa-pause"></i>'; });
   video.addEventListener('pause', () => { vPlay.innerHTML = '<i class="fa-solid fa-play"></i>'; });
-  video.addEventListener('ended', () => {
-    pause();
-    mostrarOverlay();
-    block.classList.remove('playing');
-    video.currentTime = 0;
-  });
-
-  let timeoutControls;
-  function reiniciarTimeout() {
-    clearTimeout(timeoutControls);
-    timeoutControls = setTimeout(() => {
-      if (!video.paused) block.classList.remove('playing');
-    }, 3000);
-  }
+  video.addEventListener('ended', () => { overlay.classList.remove('hidden'); block.classList.remove('playing'); video.currentTime = 0; });
+  let t;
   block.addEventListener('mousemove', () => {
     block.classList.add('playing');
-    reiniciarTimeout();
+    clearTimeout(t);
+    t = setTimeout(() => { if (!video.paused) block.classList.remove('playing'); }, 3000);
   });
+  // Si el vídeo surt de la pantalla, es pausa.
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting && !video.paused) pause(); }), { threshold: 0.15 }).observe(block);
+  }
 })();
-</script>
 
-<!-- ═══════════ COMUNICACIÓ AMB preus.html ═══════════ -->
-<script>
+/* ═══════════════════════ ANIMACIONS, NAVEGACIÓ I SCROLL ═══════════════════════ */
 (function () {
-    'use strict';
-    window.addEventListener('message', (e) => {
-        const d = e.data;
-        if (!d || typeof d !== 'object') return;
-        if (d.tipus === 'preus:demanaUsuari') {
-            try {
-                e.source.postMessage({
-                    tipus: 'visor:usuari',
-                    user: window._firebaseUser
-                        ? {
-                            uid: window._firebaseUser.uid,
-                            email: window._firebaseUser.email,
-                            displayName: window._firebaseUser.displayName,
-                            photoURL: window._firebaseUser.photoURL
-                          }
-                        : null
-                }, '*');
-            } catch (err) {}
-        }
+  const redueix = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const nav = document.getElementById('nav');
+  const barra = document.getElementById('barraProgres');
+
+  /* Notícies: el contingut el genera noticias.py, així que les animacions s'hi afegeixen des d'aquí. */
+  const noticies = document.getElementById('noticiesContingut');
+  if (noticies) {
+    noticies.querySelectorAll('.noti-hero, .noti-sec-titol, .noti-avis').forEach(el => el.setAttribute('data-r', ''));
+    noticies.querySelectorAll('.noti-grid').forEach(g => {
+      Array.from(g.children).forEach((el, i) => { el.setAttribute('data-r', ''); el.style.setProperty('--d', ((i % 3) * 0.08) + 's'); });
     });
-})();
-</script>
+    noticies.querySelectorAll('img').forEach(img => { img.loading = 'lazy'; img.decoding = 'async'; });
+  }
 
-<!-- ═══════════ DETECCIÓ D'ADMINS ═══════════ -->
-<script>
-(function () {
-    'use strict';
-    const DB_URL = 'https://tempestescat-default-rtdb.europe-west1.firebasedatabase.app';
-    let esAdmin = false;
-    let _adminsCache = null;
-    async function carregarAdmins() {
-        if (_adminsCache !== null) return _adminsCache;
-        try {
-            const r = await fetch(`${DB_URL}/admin.json`, { cache: 'no-store' });
-            if (!r.ok) { _adminsCache = {}; return {}; }
-            const d = await r.json();
-            _adminsCache = d || {};
-            return _adminsCache;
-        } catch (e) { _adminsCache = {}; return {}; }
-    }
-    async function comprovarAdmin(email) {
-        if (!email) return false;
-        const admins = await carregarAdmins();
-        const clauFirebase = email.toLowerCase().replace(/\./g, ',');
-        return admins[clauFirebase] === true;
-    }
-    window.addEventListener('tc:login', function (e) {
-        const user = e.detail || window._firebaseUser;
-        if (!user || !user.email) return;
-        comprovarAdmin(user.email).then(function (admin) {
-            esAdmin = admin;
-            window._esAdmin = admin;
-            if (admin) console.log('[Admin] Usuari admin detectat:', user.email, '→ pla Professional');
-            else console.log('[Admin] Usuari NO admin:', user.email);
-        });
-    }, true);
-    window.addEventListener('tc:logout', function () {
-        esAdmin = false;
-        window._esAdmin = false;
+  /* Quan un element ja ha entrat, li traiem l'atribut perquè els efectes :hover no hereten el retard. */
+  const acabar = el => {
+    const fi = () => { el.removeAttribute('data-r'); el.style.removeProperty('--d'); el.classList.remove('in'); };
+    const d = parseFloat(getComputedStyle(el).getPropertyValue('--d')) || 0;
+    setTimeout(fi, (d + 1) * 1000);
+  };
+  let io = null;
+  if (!redueix && 'IntersectionObserver' in window) {
+    io = new IntersectionObserver(entrades => {
+      entrades.forEach(en => {
+        if (!en.isIntersecting) return;
+        en.target.classList.add('in');
+        io.unobserve(en.target);
+        acabar(en.target);
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+  }
+  window.tcRevelar = function (arrel) {
+    (arrel || document).querySelectorAll('[data-r]').forEach(el => {
+      if (io) io.observe(el); else el.removeAttribute('data-r');
     });
-    window.esAdminActual = function () { return esAdmin; };
+  };
+  window.tcRevelar(document);
+
+  /* Comptadors animats de la capçalera */
+  const comptadors = document.querySelectorAll('[data-compta]');
+  const fmt = (v, dec) => v.toLocaleString('ca-ES', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  comptadors.forEach(el => {
+    const fi = parseFloat(el.dataset.compta), dec = parseInt(el.dataset.decimals || '0', 10);
+    const pre = el.dataset.prefix || '', suf = el.dataset.sufix || '';
+    if (redueix) return;
+    const t0 = performance.now() + 500, dur = 1600;
+    const pas = t => {
+      const p = Math.min(1, Math.max(0, (t - t0) / dur));
+      const e = 1 - Math.pow(1 - p, 4);
+      el.textContent = pre + fmt(fi * e, dec) + suf;
+      if (p < 1) requestAnimationFrame(pas);
+    };
+    el.textContent = pre + fmt(0, dec) + suf;
+    requestAnimationFrame(pas);
+  });
+
+  /* Scroll: nav, barra de progrés i lleuger efecte 3D de la captura del hero */
+  const frame = document.getElementById('heroFrame');
+  const escriptori = window.matchMedia('(min-width: 1081px)');
+  let pendent = false;
+  function onScroll() {
+    pendent = false;
+    const y = window.scrollY;
+    nav.classList.toggle('scrolled', y > 10);
+    if (y < window.innerHeight * 0.5) document.querySelectorAll('.nav-links a.actiu').forEach(a => a.classList.remove('actiu'));
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    barra.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, y / max) : 0) + ')';
+    if (frame && !redueix && escriptori.matches) {
+      const p = Math.min(1, y / 600);
+      frame.style.transform = `rotateY(${-9 + 9 * p}deg) rotateX(${5 - 5 * p}deg) translateY(${-p * 20}px)`;
+    }
+  }
+  window.addEventListener('scroll', () => { if (!pendent) { pendent = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+  onScroll();
+
+  /* Enllaç actiu del menú segons la secció visible */
+  const enllacos = Array.from(document.querySelectorAll('.nav-links a'));
+  if ('IntersectionObserver' in window) {
+    const spy = new IntersectionObserver(es => {
+      es.forEach(en => {
+        if (!en.isIntersecting) return;
+        enllacos.forEach(a => a.classList.toggle('actiu', a.getAttribute('href') === '#' + en.target.id));
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    enllacos.forEach(a => { const s = document.querySelector(a.getAttribute('href')); if (s) spy.observe(s); });
+  }
+
+  /* Menú mòbil */
+  const menuBtn = document.getElementById('menuBtn');
+  const menu = document.getElementById('menuMobil');
+  const obrirMenu = obre => {
+    menu.classList.toggle('obert', obre);
+    menu.setAttribute('aria-hidden', obre ? 'false' : 'true');
+    menuBtn.setAttribute('aria-expanded', obre ? 'true' : 'false');
+    menuBtn.innerHTML = obre ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+    document.documentElement.style.overflow = obre ? 'hidden' : '';
+    nav.classList.toggle('scrolled', obre || window.scrollY > 10);
+  };
+  menuBtn.addEventListener('click', () => obrirMenu(!menu.classList.contains('obert')));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) obrirMenu(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('obert')) obrirMenu(false); });
+  window.addEventListener('resize', () => { if (window.innerWidth > 1000 && menu.classList.contains('obert')) obrirMenu(false); });
 })();
 </script>
 
-<!-- ═══════════ REFRESC EN TORNAR DE STRIPE ═══════════ -->
+<!-- ═══════════════════════ COMUNICACIÓ AMB preus.html ═══════════════════════ -->
 <script>
 (function () {
-    'use strict';
-    const params = new URLSearchParams(location.search);
-    if (!params.has('success')) return;
-    history.replaceState({}, '', location.pathname);
-    const toast = document.getElementById('purchaseToast');
-    const planEl = document.getElementById('purchaseToastPlan');
-    const DB_URL = 'https://tempestescat-default-rtdb.europe-west1.firebasedatabase.app';
-    const noms = { 'entusiasta': 'Entusiasta', 'professional': 'Professional', 'equips': 'Equips', 'gratuït': 'Gratuït' };
-    async function carregarPla(user) {
-        try {
-            const token = await user.getIdToken();
-            const r = await fetch(`${DB_URL}/users/${encodeURIComponent(user.uid)}/pla.json?auth=${token}`, { cache: 'no-store' });
-            if (!r.ok) return null;
-            return await r.json();
-        } catch (e) { return null; }
-    }
-    let intent = 0;
-    const esperar = setInterval(async () => {
-        intent++;
-        if (!window._firebaseUser) {
-            if (intent > 30) clearInterval(esperar);
-            return;
-        }
-        clearInterval(esperar);
-        const pla = await carregarPla(window._firebaseUser);
-        if (planEl && pla && noms[pla]) planEl.textContent = noms[pla];
-        if (toast) toast.classList.add('visible');
-        window.dispatchEvent(new CustomEvent('tc:login', { detail: window._firebaseUser }));
-        setTimeout(() => { if (toast) toast.classList.remove('visible'); }, 8000);
-    }, 500);
-    setTimeout(() => clearInterval(esperar), 20000);
+  'use strict';
+  window.addEventListener('message', e => {
+    const d = e.data;
+    if (!d || typeof d !== 'object' || d.tipus !== 'preus:demanaUsuari') return;
+    try {
+      const u = window._firebaseUser;
+      e.source.postMessage({
+        tipus: 'visor:usuari',
+        user: u ? { uid: u.uid, email: u.email, displayName: u.displayName, photoURL: u.photoURL } : null
+      }, '*');
+    } catch (err) {}
+  });
 })();
 </script>
 

@@ -30,7 +30,15 @@ export async function onRequestOptions() {
     return new Response(null, { status: 204, headers: cors() });
 }
 
+// Pagaments desactivats fins que els plans estiguin llestos.
+// Per reactivar-los, posa PAGAMENTS_ACTIUS a true.
+const PAGAMENTS_ACTIUS = false;
+
 export async function onRequestPost({ request, env }) {
+    if (!PAGAMENTS_ACTIUS) {
+        return json({ error: 'Els pagaments encara no estan disponibles' }, 503);
+    }
+
     let cos;
     try { cos = await request.json(); }
     catch (e) { return json({ error: 'JSON invalid' }, 400); }
